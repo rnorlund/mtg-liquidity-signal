@@ -62,8 +62,8 @@ price, and they list in only one or two places.
 
 | Bucket | Score | Cards | Median measured spread |
 |---|---|---|---|
-| Highly liquid | 75-100 | 3,823 | 49.7% |
-| Liquid | 50-75 | 7,616 | 74.9% |
+| Highly liquid | 75-100 | 3,824 | 49.7% |
+| Liquid | 50-75 | 7,615 | 74.9% |
 | Slow | 25-50 | 20,391 | 94.3% |
 | Illiquid | 0-25 | 538 | 97.1% |
 
