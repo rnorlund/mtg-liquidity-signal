@@ -1,6 +1,6 @@
 # mtg-liquidity-signal: the Current Liquidity index
 
-**Snapshot 2026-12-08. By Cameraderie Cards. Informational only, not financial advice.**
+**Snapshot 2026-12-09. By Cameraderie Cards. Informational only, not financial advice.**
 
 Every existing model in this toolkit tells you *direction*: will a card rise (buy), has it peaked
 (sell), is it about to be reprinted (brace). None of them tells you whether you can actually
@@ -25,7 +25,7 @@ wanted. The weights lean on the spread because that is the cost an owner actuall
 
 ## Coverage
 
-Scored **32,366 cards** at this snapshot. **19,027** of them have a
+Scored **32,366 cards** at this snapshot. **18,941** of them have a
 real dealer bid (CardKingdom buylist), so their spread is **measured**, not estimated; the median
 measured spread is **86.4%**. Cards without a dealer bid are flagged
 `is_imputed` and scored from depth, activity, and demand only.
@@ -44,7 +44,7 @@ check rather than a clean test.
 
 **2. Independent proxies predict the spread (the real test).** If we rank cards using *only* depth,
 activity, and demand and deliberately **exclude the spread**, the measured spread still falls
-steadily as that spread-free score rises (rank correlation **0.276**). The
+steadily as that spread-free score rises (rank correlation **0.281**). The
 proxies that never saw the spread agree with the spread. That is genuine corroboration, not
 circular reasoning.
 
@@ -62,10 +62,10 @@ price, and they list in only one or two places.
 
 | Bucket | Score | Cards | Median measured spread |
 |---|---|---|---|
-| Highly liquid | 75-100 | 3,880 | 49.8% |
-| Liquid | 50-75 | 7,594 | 79.8% |
-| Slow | 25-50 | 20,355 | 94.3% |
-| Illiquid | 0-25 | 537 | 97.1% |
+| Highly liquid | 75-100 | 3,877 | 49.9% |
+| Liquid | 50-75 | 7,550 | 79.9% |
+| Slow | 25-50 | 20,404 | 94.3% |
+| Illiquid | 0-25 | 535 | 97.1% |
 
 ## How this plugs into the other signals
 
