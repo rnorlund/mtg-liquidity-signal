@@ -1286,41 +1286,41 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 1285,ada2f380-bca7-4d64-9587-bab11c776ba8,Pemmin's Aura,6.4,84.9621,Highly liquid,0.4942,4,True,0.2831,,,,0.0,91.9426,73.7934,,,False,2026-12-10
 1286,d9353eb6-c7e7-4d85-a0c2-32b1d091881a,Cruel Tutor,34.51,84.9576,Highly liquid,0.4883,4,True,0.3335,,,,0.0,92.4963,72.8955,,,False,2026-12-10
 1287,5b8b1f03-9e2e-40f2-97e0-c9fb8d780d56,Wave of Vitriol,1.03,84.9537,Highly liquid,0.4961,4,True,0.2501,,,,0.0,91.6763,74.1975,,,False,2026-12-10
-1288,531e6ffb-28e0-4e8e-ad88-2f3a243789cf,"Lady Zhurong, Warrior Queen",109.08,84.9478,Highly liquid,0.1999,4,True,0.6059,0.6667,6.0,,0.0,99.9578,62.8254,82.5806,,False,2026-12-10
-1289,0a570fdb-2104-4592-b158-5b5d88f1d087,Shadow Puppeteers,3.42,84.9282,Highly liquid,0.4489,4,True,0.3784,,,,0.0,93.2187,71.6634,,,False,2026-12-10
-1290,9ab36915-b600-4970-961a-403f5da0dba1,Wanderwine Prophets,8.88,84.9224,Highly liquid,0.4177,4,True,0.5186,,,,0.0,96.5672,66.2907,,,False,2026-12-10
-1291,e30d5114-40d7-4dc5-8067-9c5e9625e097,Contest of Claws,7.36,84.9198,Highly liquid,0.4494,4,True,0.361,,,,0.0,92.8892,72.1689,,,False,2026-12-10
-1292,6d194882-ca37-49bb-ac9f-a751c53850a8,Bribery,5.175,84.9189,Highly liquid,0.4935,4,True,0.3101,,,,0.0,92.1087,73.4152,,,False,2026-12-10
-1293,77e604fe-d6ca-495f-ba22-a7d8ba88c8b5,Corrupt Eunuchs,8.71,84.9187,Highly liquid,0.4942,4,True,0.2913,,,,0.0,91.9426,73.6803,,,False,2026-12-10
-1294,5feedfb0-30e6-400d-9e28-d541ea1aa14e,Plague Spitter,1.23,84.9145,Highly liquid,0.4961,4,True,0.2585,,,,0.0,91.6763,74.0955,,,False,2026-12-10
-1295,8b119579-38e1-4509-9dcb-019d5a160ac2,False Defeat,26.505,84.9135,Highly liquid,0.4373,4,True,0.4597,,,,0.0,94.9879,68.7945,,,False,2026-12-10
-1296,5859fd59-8732-414a-8932-007980af495d,Woodland Bellower,5.245,84.912,Highly liquid,0.4162,4,True,0.5339,,,,0.0,96.9442,65.6604,,,False,2026-12-10
-1297,b9490b52-6c3f-437b-b2c2-9e81c4b43b61,Oath of Ghouls,3.905,84.9117,Highly liquid,0.4432,4,True,0.4211,,,,1.0,94.0519,70.2873,,,False,2026-12-10
-1298,5653b40f-c566-4a14-b188-a9268ea36218,Firestorm Phoenix,27.69,84.9066,Highly liquid,0.4443,4,True,0.4052,,,,1.0,93.7039,70.8311,,,False,2026-12-10
-1299,cd535fa3-6fd8-4227-97fd-3ef07cb0598d,Sheltered Valley,1.115,84.9038,Highly liquid,0.4186,4,True,0.5179,,,,1.0,96.4802,66.3815,,,False,2026-12-10
-1300,703243f0-8cb3-420f-958f-5fd4bde30293,Savannah,334.78,84.8857,Highly liquid,0.48,4,True,0.3424,,,,1.0,92.5174,72.6749,,,False,2026-12-10
-1301,eeb50bfc-8443-482b-bfc1-ea96b37809cd,Demilich,1.365,84.8796,Highly liquid,0.4961,4,True,0.2661,,,,0.0,91.6763,74.0047,,,False,2026-12-10
-1302,d8df9813-0376-4d30-8cdc-30451fb67726,Will of the Mardu,6.765,84.8761,Highly liquid,0.4942,4,True,0.2998,,,,0.0,91.9426,73.5697,,,False,2026-12-10
-1303,aa41e0e6-d04e-48d6-8450-02b972dd0bb1,Mnemonic Betrayal,5.74,84.8747,Highly liquid,0.4935,4,True,0.3165,,,,0.0,92.1087,73.3003,,,False,2026-12-10
-1304,f5420901-b5e6-4d54-b3e8-5f45e37f1fab,Headliner Scarlett,4.88,84.8746,Highly liquid,0.4464,4,True,0.3974,,,,0.0,93.4903,71.0894,,,False,2026-12-10
-1305,a39d541e-86c1-4595-a2e9-f107def5bbc6,Funeral Room // Awakening Hall,6.71,84.8664,Highly liquid,0.4942,4,True,0.3016,,,,0.0,91.9426,73.5444,,,False,2026-12-10
-1306,7d95e72a-461e-4993-a190-847466a4b17c,"Gwenna, Eyes of Gaea",4.775,84.8618,Highly liquid,0.4415,4,True,0.4366,,,,0.0,94.3525,69.6768,,,False,2026-12-10
-1307,967e8b3f-8266-4d9a-a38b-d0e10184e1e4,Akroma's Memorial,37.77,84.8617,Highly liquid,0.4908,4,True,0.341,,,,0.0,92.4568,72.7095,,,False,2026-12-10
-1308,195107ad-879d-4b02-a44a-a3ba70fedf88,Desert,4.28,84.8584,Highly liquid,0.4493,4,True,0.3752,,,,0.0,93.0474,71.7561,,,False,2026-12-10
-1309,0b96cd7a-2132-4ff2-9666-6e2fbd0a2160,"Thurid, Mare of Destiny",5.43,84.8517,Highly liquid,0.4927,4,True,0.3319,,,,0.0,92.3038,72.9283,,,False,2026-12-10
-1310,d0c0a2ef-27b4-4186-8538-6ba5d35d85bb,"Galadriel, Gift-Giver",6.84,84.8512,Highly liquid,0.4927,4,True,0.3319,,,,0.0,92.3038,72.9271,,,False,2026-12-10
-1311,e0aa5e3d-17c0-4ac7-9d76-9ce579d1eb2b,Avenging Hunter,5.6,84.8503,Highly liquid,0.4393,4,True,0.4522,,,,0.0,94.7242,69.0521,,,False,2026-12-10
-1312,72205fac-a94a-45cc-94c6-40ece2fdce0e,Storm the Vault // Vault of Catlacan,5.725,84.8476,Highly liquid,0.4942,4,True,0.3049,,,,0.0,91.9426,73.4955,,,False,2026-12-10
-1313,6a262f53-2eea-45d0-8189-9222d66f1b52,Shifting Sliver,1.905,84.8462,Highly liquid,0.4975,4,True,0.1436,,,,0.0,90.9961,75.0063,,,False,2026-12-10
-1314,98c389ed-b960-42e2-9c76-a062f77c9a78,"Teferi, Who Slows the Sunset",5.095,84.8407,Highly liquid,0.4438,4,True,0.4183,,,,0.0,93.8937,70.3559,,,False,2026-12-10
-1315,f475b636-eb7f-4dd7-bc87-a1af07064ffe,Lifeline,29.405,84.8383,Highly liquid,0.4472,4,True,0.392,,,,1.0,93.3189,71.2692,,,False,2026-12-10
-1316,af147bb6-aa46-4fc9-af96-de3740c19fd5,Mountain Stronghold,6.3,84.8374,Highly liquid,0.4927,4,True,0.3338,,,,0.0,92.3038,72.8912,,,False,2026-12-10
-1317,ed1d21ba-ddfe-4f82-9e37-93f9e2c7ba33,Satoru Umezawa,0.99,84.8268,Highly liquid,0.4961,4,True,0.2781,,,,0.0,91.6763,73.8675,,,False,2026-12-10
-1318,2e94bfb2-9f7d-43af-8995-6cd5ffb15b21,Lord of the Nazgûl,5.025,84.8251,Highly liquid,0.4927,4,True,0.335,,,,0.0,92.3038,72.8591,,,False,2026-12-10
-1319,7179c2c5-c59c-4793-a3b5-28d26d755157,Paradigm Shift,6.04,84.8247,Highly liquid,0.4226,4,True,0.5134,,,,1.0,96.2455,66.5514,,,False,2026-12-10
-1320,349d8ef9-e07a-416f-a5b1-2c2be6bb322d,Fire Dragon,4.345,84.8025,Highly liquid,0.4489,4,True,0.3896,,,,0.0,93.2187,71.3365,,,False,2026-12-10
-1321,2fdeb920-2e48-4308-9517-743eec219c04,Necrotic Ooze,13.22,84.8006,Highly liquid,0.4521,4,True,0.3551,,,,0.0,92.5912,72.3357,,,False,2026-12-10
-1322,c7b044c3-3cfa-407e-bf20-2875e8e04b7b,Brazen Borrower // Petty Theft,2.135,84.7987,Highly liquid,0.4975,4,True,0.1703,,,,0.0,90.9961,74.8828,,,False,2026-12-10
+1288,0a570fdb-2104-4592-b158-5b5d88f1d087,Shadow Puppeteers,3.42,84.9282,Highly liquid,0.4489,4,True,0.3784,,,,0.0,93.2187,71.6634,,,False,2026-12-10
+1289,9ab36915-b600-4970-961a-403f5da0dba1,Wanderwine Prophets,8.88,84.9224,Highly liquid,0.4177,4,True,0.5186,,,,0.0,96.5672,66.2907,,,False,2026-12-10
+1290,e30d5114-40d7-4dc5-8067-9c5e9625e097,Contest of Claws,7.36,84.9198,Highly liquid,0.4494,4,True,0.361,,,,0.0,92.8892,72.1689,,,False,2026-12-10
+1291,6d194882-ca37-49bb-ac9f-a751c53850a8,Bribery,5.175,84.9189,Highly liquid,0.4935,4,True,0.3101,,,,0.0,92.1087,73.4152,,,False,2026-12-10
+1292,77e604fe-d6ca-495f-ba22-a7d8ba88c8b5,Corrupt Eunuchs,8.71,84.9187,Highly liquid,0.4942,4,True,0.2913,,,,0.0,91.9426,73.6803,,,False,2026-12-10
+1293,5feedfb0-30e6-400d-9e28-d541ea1aa14e,Plague Spitter,1.23,84.9145,Highly liquid,0.4961,4,True,0.2585,,,,0.0,91.6763,74.0955,,,False,2026-12-10
+1294,8b119579-38e1-4509-9dcb-019d5a160ac2,False Defeat,26.505,84.9135,Highly liquid,0.4373,4,True,0.4597,,,,0.0,94.9879,68.7945,,,False,2026-12-10
+1295,5859fd59-8732-414a-8932-007980af495d,Woodland Bellower,5.245,84.912,Highly liquid,0.4162,4,True,0.5339,,,,0.0,96.9442,65.6604,,,False,2026-12-10
+1296,b9490b52-6c3f-437b-b2c2-9e81c4b43b61,Oath of Ghouls,3.905,84.9117,Highly liquid,0.4432,4,True,0.4211,,,,1.0,94.0519,70.2873,,,False,2026-12-10
+1297,5653b40f-c566-4a14-b188-a9268ea36218,Firestorm Phoenix,27.69,84.9066,Highly liquid,0.4443,4,True,0.4052,,,,1.0,93.7039,70.8311,,,False,2026-12-10
+1298,cd535fa3-6fd8-4227-97fd-3ef07cb0598d,Sheltered Valley,1.115,84.9038,Highly liquid,0.4186,4,True,0.5179,,,,1.0,96.4802,66.3815,,,False,2026-12-10
+1299,703243f0-8cb3-420f-958f-5fd4bde30293,Savannah,334.78,84.8857,Highly liquid,0.48,4,True,0.3424,,,,1.0,92.5174,72.6749,,,False,2026-12-10
+1300,eeb50bfc-8443-482b-bfc1-ea96b37809cd,Demilich,1.365,84.8796,Highly liquid,0.4961,4,True,0.2661,,,,0.0,91.6763,74.0047,,,False,2026-12-10
+1301,d8df9813-0376-4d30-8cdc-30451fb67726,Will of the Mardu,6.765,84.8761,Highly liquid,0.4942,4,True,0.2998,,,,0.0,91.9426,73.5697,,,False,2026-12-10
+1302,aa41e0e6-d04e-48d6-8450-02b972dd0bb1,Mnemonic Betrayal,5.74,84.8747,Highly liquid,0.4935,4,True,0.3165,,,,0.0,92.1087,73.3003,,,False,2026-12-10
+1303,f5420901-b5e6-4d54-b3e8-5f45e37f1fab,Headliner Scarlett,4.88,84.8746,Highly liquid,0.4464,4,True,0.3974,,,,0.0,93.4903,71.0894,,,False,2026-12-10
+1304,a39d541e-86c1-4595-a2e9-f107def5bbc6,Funeral Room // Awakening Hall,6.71,84.8664,Highly liquid,0.4942,4,True,0.3016,,,,0.0,91.9426,73.5444,,,False,2026-12-10
+1305,7d95e72a-461e-4993-a190-847466a4b17c,"Gwenna, Eyes of Gaea",4.775,84.8618,Highly liquid,0.4415,4,True,0.4366,,,,0.0,94.3525,69.6768,,,False,2026-12-10
+1306,967e8b3f-8266-4d9a-a38b-d0e10184e1e4,Akroma's Memorial,37.77,84.8617,Highly liquid,0.4908,4,True,0.341,,,,0.0,92.4568,72.7095,,,False,2026-12-10
+1307,195107ad-879d-4b02-a44a-a3ba70fedf88,Desert,4.28,84.8584,Highly liquid,0.4493,4,True,0.3752,,,,0.0,93.0474,71.7561,,,False,2026-12-10
+1308,0b96cd7a-2132-4ff2-9666-6e2fbd0a2160,"Thurid, Mare of Destiny",5.43,84.8517,Highly liquid,0.4927,4,True,0.3319,,,,0.0,92.3038,72.9283,,,False,2026-12-10
+1309,d0c0a2ef-27b4-4186-8538-6ba5d35d85bb,"Galadriel, Gift-Giver",6.84,84.8512,Highly liquid,0.4927,4,True,0.3319,,,,0.0,92.3038,72.9271,,,False,2026-12-10
+1310,e0aa5e3d-17c0-4ac7-9d76-9ce579d1eb2b,Avenging Hunter,5.6,84.8503,Highly liquid,0.4393,4,True,0.4522,,,,0.0,94.7242,69.0521,,,False,2026-12-10
+1311,72205fac-a94a-45cc-94c6-40ece2fdce0e,Storm the Vault // Vault of Catlacan,5.725,84.8476,Highly liquid,0.4942,4,True,0.3049,,,,0.0,91.9426,73.4955,,,False,2026-12-10
+1312,6a262f53-2eea-45d0-8189-9222d66f1b52,Shifting Sliver,1.905,84.8462,Highly liquid,0.4975,4,True,0.1436,,,,0.0,90.9961,75.0063,,,False,2026-12-10
+1313,98c389ed-b960-42e2-9c76-a062f77c9a78,"Teferi, Who Slows the Sunset",5.095,84.8407,Highly liquid,0.4438,4,True,0.4183,,,,0.0,93.8937,70.3559,,,False,2026-12-10
+1314,f475b636-eb7f-4dd7-bc87-a1af07064ffe,Lifeline,29.405,84.8383,Highly liquid,0.4472,4,True,0.392,,,,1.0,93.3189,71.2692,,,False,2026-12-10
+1315,af147bb6-aa46-4fc9-af96-de3740c19fd5,Mountain Stronghold,6.3,84.8374,Highly liquid,0.4927,4,True,0.3338,,,,0.0,92.3038,72.8912,,,False,2026-12-10
+1316,ed1d21ba-ddfe-4f82-9e37-93f9e2c7ba33,Satoru Umezawa,0.99,84.8268,Highly liquid,0.4961,4,True,0.2781,,,,0.0,91.6763,73.8675,,,False,2026-12-10
+1317,2e94bfb2-9f7d-43af-8995-6cd5ffb15b21,Lord of the Nazgûl,5.025,84.8251,Highly liquid,0.4927,4,True,0.335,,,,0.0,92.3038,72.8591,,,False,2026-12-10
+1318,7179c2c5-c59c-4793-a3b5-28d26d755157,Paradigm Shift,6.04,84.8247,Highly liquid,0.4226,4,True,0.5134,,,,1.0,96.2455,66.5514,,,False,2026-12-10
+1319,349d8ef9-e07a-416f-a5b1-2c2be6bb322d,Fire Dragon,4.345,84.8025,Highly liquid,0.4489,4,True,0.3896,,,,0.0,93.2187,71.3365,,,False,2026-12-10
+1320,2fdeb920-2e48-4308-9517-743eec219c04,Necrotic Ooze,13.22,84.8006,Highly liquid,0.4521,4,True,0.3551,,,,0.0,92.5912,72.3357,,,False,2026-12-10
+1321,c7b044c3-3cfa-407e-bf20-2875e8e04b7b,Brazen Borrower // Petty Theft,2.135,84.7987,Highly liquid,0.4975,4,True,0.1703,,,,0.0,90.9961,74.8828,,,False,2026-12-10
+1322,531e6ffb-28e0-4e8e-ad88-2f3a243789cf,"Lady Zhurong, Warrior Queen",109.08,84.796,Highly liquid,0.1999,4,True,0.6059,0.8,5.0,,0.0,99.9578,62.8254,81.9355,,False,2026-12-10
 1323,fc299c1c-50f3-492a-b6b8-a3664bb72ab7,True Conviction,5.05,84.7783,Highly liquid,0.4493,4,True,0.3819,,,,0.0,93.0474,71.5479,,,False,2026-12-10
 1324,22aa8e7f-b30d-49e2-b99e-9232e1a3bcf3,"Zhao Zilong, Tiger General",91.775,84.7636,Highly liquid,0.4444,4,True,0.4142,,,,0.0,93.6722,70.5098,,,False,2026-12-10
 1325,a97c8482-775c-4f11-9872-25b4f9bfcb1a,Krark's Thumb,14.09,84.7563,Highly liquid,0.4345,4,True,0.4782,,,,0.0,95.1909,68.061,,,False,2026-12-10
@@ -1424,89 +1424,89 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 1423,53d0720d-a2dc-418f-94cc-f150fa47d23f,Censorship,6.04,84.1955,Highly liquid,0.4991,4,True,0.162,,,,0.0,89.9863,74.9303,,,False,2026-12-10
 1424,960b1251-12af-4766-8df1-bb98e7e967f5,Taoist Hermit,8.925,84.1907,Highly liquid,0.4494,4,True,0.4219,,,,0.0,92.8892,70.2731,,,False,2026-12-10
 1425,ba1d34ab-7529-4f47-a5e7-7d8f66d7b901,Leveler,5.08,84.1899,Highly liquid,0.4393,4,True,0.4949,,,,0.0,94.7242,67.3349,,,False,2026-12-10
-1426,5e060d58-4d6e-425c-b7d4-727669fcce5b,Buster Sword,47.335,84.1881,Highly liquid,0.3999,4,True,0.2276,0.4,40.0,,0.0,97.5506,74.4317,69.6584,,False,2026-12-10
-1427,32e60fb4-e841-4f82-9c83-5e63766e8e6f,Spellstutter Sprite,4.61,84.1875,Highly liquid,0.4991,4,True,0.165,,,,0.0,89.9863,74.9093,,,False,2026-12-10
-1428,3405c8a9-a8d6-4b45-9b64-94141076603b,Wavebreak Hippocamp,3.18,84.184,Highly liquid,0.4987,4,True,0.2116,,,,0.0,90.1788,74.5923,,,False,2026-12-10
-1429,3b1c6c1e-e298-4f45-8ab7-e0bb5358e11f,"Torsten, Founder of Benalia",2.035,84.1696,Highly liquid,0.4978,4,True,0.3035,,,,0.0,90.8247,73.5215,,,False,2026-12-10
-1430,b194f277-5045-4391-8b48-d555a6d657a7,The Lord of Pain,10.3,84.1667,Highly liquid,0.4345,4,True,0.5144,,,,0.0,95.1909,66.5279,,,False,2026-12-10
-1431,c022b5df-1d85-44c0-94a1-d01b345b845b,Bureau Headmaster,4.865,84.157,Highly liquid,0.4927,4,True,0.397,,,,0.0,92.3038,71.1221,,,False,2026-12-10
-1432,8fd7503b-e722-49a7-a8ac-786e7354bc95,B.F.M. (Big Furry Monster),14.42,84.1353,Highly liquid,0.4398,4,True,0.4926,,,,0.0,94.5977,67.3955,,,False,2026-12-10
-1433,7140d726-0136-43af-84b5-85005a66a186,Metamorphosis,7.63,84.1337,Highly liquid,0.4927,4,True,0.3979,,,,0.0,92.3038,71.0616,,,False,2026-12-10
-1434,cd3d79e9-c72e-4321-bca1-54505d51331a,Conduit of Ruin,4.44,84.1286,Highly liquid,0.4493,4,True,0.4315,,,,0.0,93.0474,69.8585,,,False,2026-12-10
-1435,93b91d18-6acf-42e5-9a31-bc6e01f90c1f,Hadana's Climb // Winged Temple of Orazca,2.805,84.125,Highly liquid,0.4986,4,True,0.2465,,,,0.0,90.3027,74.2407,,,False,2026-12-10
-1436,5cb495a2-c683-4066-b6ee-d0b7d8843cb9,Aerathi Berserker,2.44,84.1176,Highly liquid,0.498,4,True,0.295,,,,0.0,90.6718,73.6309,,,False,2026-12-10
-1437,c304777a-39a9-4a2a-8cec-8116afb34c5b,Thalakos Deceiver,4.56,84.1106,Highly liquid,0.4438,4,True,0.4672,,,,0.0,93.8937,68.4577,,,False,2026-12-10
-1438,ad95eac2-5b48-4102-9988-a6d7b1ec30e0,Patriar's Seal,4.37,84.1015,Highly liquid,0.4493,4,True,0.4336,,,,0.0,93.0474,69.7881,,,False,2026-12-10
-1439,caf89756-fb78-4e58-a730-001393ffa0a8,Deathbringer Liege,1.435,84.0995,Highly liquid,0.4975,4,True,0.3259,,,,0.0,90.9961,73.0649,,,False,2026-12-10
-1440,2a521811-7106-4531-b69c-631e207b8988,Chancellor of the Tangle,1.255,84.0969,Highly liquid,0.4966,4,True,0.3514,,,,0.0,91.3889,72.4296,,,False,2026-12-10
-1441,2e420001-2b3d-4eb7-b01c-3a49d5e241c2,Rabble Rousing,0.94,84.0955,Highly liquid,0.4966,4,True,0.3517,,,,0.0,91.3889,72.4259,,,False,2026-12-10
-1442,8fcf50cd-e6d0-4516-850f-d42ee75dcc3a,Expedition Map,1.79,84.0917,Highly liquid,0.4982,4,True,0.2837,,,,0.0,90.5347,73.7829,,,False,2026-12-10
-1443,d73191d8-6f94-4fba-acd2-2d0490e3ac00,The Balrog of Moria,6.635,84.0884,Highly liquid,0.4393,4,True,0.5006,,,,0.0,94.7242,67.0711,,,False,2026-12-10
-1444,21338b71-37f5-4121-9b84-565025ebcd17,Black Market,5.1,84.0851,Highly liquid,0.4464,4,True,0.4527,,,,0.0,93.4903,69.0367,,,False,2026-12-10
-1445,2bfc7467-1316-43d3-9ca6-ff36cc2de607,Kor Spiritdancer,1.58,84.08,Highly liquid,0.4975,4,True,0.3281,,,,0.0,90.9961,73.0142,,,False,2026-12-10
-1446,de6e4aa2-23f1-46e5-a061-05522944e0c6,For the Common Good,4.885,84.0755,Highly liquid,0.4991,4,True,0.208,,,,0.0,89.9863,74.6183,,,False,2026-12-10
-1447,3ee451e7-2b2f-4ce7-af96-540bba555c60,King of the Oathbreakers,2.71,84.0615,Highly liquid,0.4983,4,True,0.2754,,,,0.0,90.4108,73.9027,,,False,2026-12-10
-1448,ecc435e2-deb1-420a-a79f-01dd08747314,Pyroblast,4.43,84.0427,Highly liquid,0.4927,4,True,0.4055,,,,0.0,92.3038,70.8249,,,False,2026-12-10
-1449,2f533667-e29b-4bec-897a-e7a9eee08314,Hullbreacher,2.275,84.037,Highly liquid,0.4982,4,True,0.2941,,,,0.0,90.5347,73.6407,,,False,2026-12-10
-1450,560a5452-0dc3-421d-bf16-8843a35dae6f,Legion Loyalist,4.495,84.0316,Highly liquid,0.4464,4,True,0.456,,,,0.0,93.4903,68.8976,,,False,2026-12-10
-1451,615927c2-3fb0-4e64-a1a7-55fb56de1423,Soul Shatter,3.91,84.0237,Highly liquid,0.4927,4,True,0.4079,,,,0.0,92.3038,70.7755,,,False,2026-12-10
-1452,b2cefcd6-4b81-479c-86ff-1695b836972c,"Kruphix, God of Horizons",3.18,84.0157,Highly liquid,0.4987,4,True,0.2533,,,,0.0,90.1788,74.1548,,,False,2026-12-10
-1453,3d3eb043-8ce6-461a-b8bc-67f0ba6cd580,"Taeko, the Patient Avalanche",2.405,84.0131,Highly liquid,0.4986,4,True,0.2712,,,,0.0,90.3027,73.9497,,,False,2026-12-10
-1454,bccd8298-e056-4b91-b090-408c75467b92,Ritual of the Machine,7.58,84.0089,Highly liquid,0.4942,4,True,0.3906,,,,1.0,91.9426,71.3149,,,False,2026-12-10
-1455,0dc4bf39-67d6-44e5-8993-dd18b20cfdee,Ultima Weapon,4.615,84.0049,Highly liquid,0.4927,4,True,0.4095,,,,0.0,92.3038,70.7267,,,False,2026-12-10
-1456,89b24b5f-d837-4274-8877-8ff7dc2708ba,"Drana, Liberator of Malakir",1.89,84.0047,Highly liquid,0.4978,4,True,0.3248,,,,0.0,90.8247,73.0927,,,False,2026-12-10
-1457,dda8bf18-9396-45e6-829c-8691f49f7290,Dramatic Entrance,1.785,84.0044,Highly liquid,0.4975,4,True,0.3369,,,,0.0,90.9961,72.8177,,,False,2026-12-10
-1458,bd56225e-8c80-4328-9ca0-0fff4969573d,Battlemage's Bracers,4.425,84.0025,Highly liquid,0.4992,4,True,0.1767,,,,0.0,89.7279,74.842,,,False,2026-12-10
-1459,33e88072-3840-4090-8d0b-7fb38279e150,"Megatron, Tyrant // Megatron, Destructive Force",1.535,83.9954,Highly liquid,0.4966,4,True,0.3612,,,,0.0,91.3889,72.1658,,,False,2026-12-10
-1460,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",3.025,83.9953,Highly liquid,0.4987,4,True,0.2582,,,,0.0,90.1788,74.1017,,,False,2026-12-10
-1461,08e90e85-4103-4acb-a8a7-e1329b460aa7,Brightstone Ritual,2.385,83.994,Highly liquid,0.4982,4,True,0.3024,,,,0.0,90.5347,73.5289,,,False,2026-12-10
-1462,112322ad-8f66-4cd4-98a1-f425d61a69ce,True-Name Nemesis,2.645,83.9924,Highly liquid,0.4986,4,True,0.2759,,,,0.0,90.3027,73.8959,,,False,2026-12-10
-1463,6168fab8-ca10-4720-80b3-f910a87a1155,"Sliv-Mizzet, Hivemind",18.69,83.9883,Highly liquid,0.3798,4,True,0.6925,,,,0.0,98.9506,60.0485,,,False,2026-12-10
-1464,54ca5904-9099-497a-9684-101656025487,"Terra, Magical Adept // Esper Terra",2.275,83.9805,Highly liquid,0.4978,4,True,0.3273,,,,0.0,90.8247,73.0296,,,False,2026-12-10
-1465,73b3682f-396a-4ebe-aaac-6ce3ee36283a,Weatherlight,2.335,83.97,Highly liquid,0.4982,4,True,0.3069,,,,0.0,90.5347,73.4665,,,False,2026-12-10
-1466,367d4cf2-270f-4236-af10-7d5e8ea8c9fe,Persist,5.365,83.9626,Highly liquid,0.4992,4,True,0.1933,,,,0.0,89.7279,74.7382,,,False,2026-12-10
-1467,99e3b8ee-29e3-41de-af31-a4e8800c4619,Symbiotic Wurm,3.06,83.9591,Highly liquid,0.4986,4,True,0.2818,,,,0.0,90.3027,73.8094,,,False,2026-12-10
-1468,782dcbc4-5a11-42f5-b8d9-4572e36d45b3,Summoner's Pact,4.435,83.9553,Highly liquid,0.4992,4,True,0.1958,,,,0.0,89.7279,74.719,,,False,2026-12-10
-1469,8241277d-654f-4985-9d49-a22c1e59eec2,Zombie Apocalypse,0.955,83.9432,Highly liquid,0.4961,4,True,0.3815,,,,0.0,91.6763,71.5701,,,False,2026-12-10
-1470,536c1112-694f-42f8-a7b1-604389e54a95,"Chandra, the Firebrand",1.06,83.9265,Highly liquid,0.4961,4,True,0.3826,,,,0.0,91.6763,71.5269,,,False,2026-12-10
-1471,f7f78825-10d6-441a-ae26-51b77cc271cd,Hexplate Wallbreaker,6.135,83.9248,Highly liquid,0.4992,4,True,0.115,,,,0.0,89.4405,75.0996,,,False,2026-12-10
-1472,c13079d5-6749-43e5-a8ee-ef3af31ff679,Blast-Furnace Hellkite,6.3,83.9179,Highly liquid,0.4992,4,True,0.1204,,,,0.0,89.4405,75.0817,,,False,2026-12-10
-1473,cdada8f0-d001-485c-a245-5e1c1ab748ab,Young Wei Recruits,2.035,83.9156,Highly liquid,0.3719,4,True,0.718,,,,0.0,99.2196,59.4294,,,False,2026-12-10
-1474,65c32889-3d70-449f-af76-05385c78c5a9,Evercoat Ursine,1.775,83.9151,Highly liquid,0.498,4,True,0.3243,,,,0.0,90.6718,73.1044,,,False,2026-12-10
-1475,30bb01c1-9253-4251-80e7-fb8236b3d858,"Chandra, Spark Hunter",3.245,83.9121,Highly liquid,0.4987,4,True,0.2765,,,,0.0,90.1788,73.8854,,,False,2026-12-10
-1476,fffcb71f-e802-436e-917d-eaa6607ab74f,"Toralf, God of Fury // Toralf's Hammer",4.42,83.9008,Highly liquid,0.4992,4,True,0.2128,,,,0.0,89.7279,74.5775,,,False,2026-12-10
-1477,4cd82c7a-86df-4d29-b578-c009208c0d4b,Agent of Treachery,4.29,83.8967,Highly liquid,0.4438,4,True,0.481,,,,0.0,93.8937,67.9016,,,False,2026-12-10
-1478,417b9d9c-0a67-4554-a275-a6ae15a04bfb,"Seifer, Balamb Rival",3.055,83.8932,Highly liquid,0.3992,4,True,0.6476,,,,0.0,97.9751,61.3622,,,False,2026-12-10
-1479,6052822d-47a2-4d69-a32d-40cdd600d7a9,"Oona, Queen of the Fae",1.15,83.8878,Highly liquid,0.4961,4,True,0.3864,,,,0.0,91.6763,71.4261,,,False,2026-12-10
-1480,75fffc1b-db65-4c6b-9503-db50fccb837c,Broken Dam,8.095,83.8873,Highly liquid,0.4618,4,True,0.4276,,,,0.0,92.5596,70.0117,,,False,2026-12-10
-1481,01c2b66a-66d1-4282-a078-b1fa737c57f4,Pir's Whim,1.91,83.8785,Highly liquid,0.4983,4,True,0.3093,,,,0.0,90.4108,73.4269,,,False,2026-12-10
-1482,d75b2b8e-05c9-47da-b359-a867256d78ea,Insidious Roots,1.965,83.87,Highly liquid,0.4983,4,True,0.3108,,,,0.0,90.4108,73.4047,,,False,2026-12-10
-1483,0b64da77-ca1c-427b-b48b-b919f0fe08e9,"Gregor, Shrewd Magistrate",4.625,83.8669,Highly liquid,0.4991,4,True,0.2609,,,,0.0,89.9863,74.0758,,,False,2026-12-10
-1484,5bc66b2d-a93c-449d-a090-b61e1613aa15,Polymorphist's Jest,5.55,83.861,Highly liquid,0.4494,4,True,0.4436,,,,0.0,92.8892,69.4161,,,False,2026-12-10
-1485,2c10cae2-951a-4f4f-94e4-8713b58d07dd,Pyrite Spellbomb,4.65,83.86,Highly liquid,0.4991,4,True,0.2626,,,,0.0,89.9863,74.0578,,,False,2026-12-10
-1486,1c06c093-18ab-49e6-a82d-38e826d25016,Harmonic Sliver,0.98,83.859,Highly liquid,0.4961,4,True,0.3891,,,,0.0,91.6763,71.3514,,,False,2026-12-10
-1487,84e7be36-b8cd-4111-a91b-3628f421d5d5,Murmuration,1.71,83.8442,Highly liquid,0.4975,4,True,0.3526,,,,0.0,90.9961,72.4012,,,False,2026-12-10
-1488,a2b48695-f7d7-42ce-a8a0-2a723428542a,Darkslick Shores,2.725,83.8437,Highly liquid,0.4987,4,True,0.2893,,,,0.0,90.1788,73.7075,,,False,2026-12-10
-1489,65986c1b-8e51-4604-b685-d82fa7d1263a,Skullclamp,5.995,83.8435,Highly liquid,0.4992,4,True,0.1694,,,,0.0,89.4405,74.8883,,,False,2026-12-10
-1490,902a7588-602c-456f-8250-c94f35e56d3a,Norwood Priestess,32.99,83.8412,Highly liquid,0.4908,4,True,0.4268,,,,0.0,92.4568,70.0562,,,False,2026-12-10
-1491,53ee4254-fef7-49ec-aafc-0320987764e6,Kynaios and Tiro of Meletis,5.745,83.8388,Highly liquid,0.4992,4,True,0.171,,,,0.0,89.4405,74.876,,,False,2026-12-10
-1492,86ec0b56-497f-481c-a03a-c4e64e8e7404,Searslicer Goblin,1.73,83.8381,Highly liquid,0.4978,4,True,0.343,,,,0.0,90.8247,72.6595,,,False,2026-12-10
-1493,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,23.32,83.8377,Highly liquid,0.4883,4,True,0.4282,,,,0.0,92.4963,69.9839,,,False,2026-12-10
-1494,abaddcce-9039-4b4e-baf8-fdab304b5c52,Sword of Hours,4.305,83.8338,Highly liquid,0.4991,4,True,0.2675,,,,0.0,89.9863,73.9899,,,False,2026-12-10
-1495,89eb4c39-35ae-405b-8af4-779880cb11c9,The Masamune,5.08,83.8317,Highly liquid,0.4992,4,True,0.2315,,,,0.0,89.7279,74.3977,,,False,2026-12-10
-1496,d2aaf485-8c74-4a27-b80b-f600c20d8b9c,"Hokori, Dust Drinker",1.74,83.8307,Highly liquid,0.4972,4,True,0.3638,,,,0.0,91.178,72.075,,,False,2026-12-10
-1497,40b36bc6-c185-4bda-99e7-0118953c2c97,Yavimaya Coast,8.215,83.828,Highly liquid,0.4162,4,True,0.6051,,,,0.0,96.9442,62.8421,,,False,2026-12-10
-1498,de83b1a4-0ce0-4cc1-aff3-6d0239d92302,Hostile Investigator,2.465,83.8194,Highly liquid,0.4987,4,True,0.2937,,,,0.0,90.1788,73.6445,,,False,2026-12-10
-1499,aa2da79c-b36c-4120-8d7d-f5571e87e45e,Blood Tribute,4.44,83.8193,Highly liquid,0.4927,4,True,0.4227,,,,0.0,92.3038,70.2441,,,False,2026-12-10
-1500,9097457c-ceb3-4944-8f01-c28ddefbb270,Eightfold Maze,32.125,83.8152,Highly liquid,0.3999,4,True,0.6392,,,,0.0,97.6772,61.6359,,,False,2026-12-10
-1501,eedd5a17-d0fe-4a13-8f2c-f343bfa43f92,Shard of the Nightbringer,5.095,83.8062,Highly liquid,0.4992,4,True,0.2375,,,,0.0,89.7279,74.3316,,,False,2026-12-10
-1502,8dcd7e2b-75a9-476a-a0a0-798613e8dad6,"Sauron, the Necromancer",6.435,83.8041,Highly liquid,0.4993,4,True,0.0732,,,,0.0,89.1927,75.1824,,,False,2026-12-10
-1503,9df60bb7-2dd4-4d22-b814-f52145356424,"Gríma, Saruman's Footman",6.98,83.8017,Highly liquid,0.4992,4,True,0.1868,,,,0.0,89.4405,74.7796,,,False,2026-12-10
-1504,0334a2f8-a74a-44c9-ba64-d9b7fabe160c,Cosmic Spider-Man,4.585,83.7986,Highly liquid,0.4991,4,True,0.2757,,,,0.0,89.9863,73.8984,,,False,2026-12-10
-1505,c2679c32-a23d-4953-bb48-b46580439ce2,Bontu the Glorified,2.045,83.7861,Highly liquid,0.498,4,True,0.3388,,,,0.0,90.6718,72.7689,,,False,2026-12-10
-1506,52d8e70b-7e94-4e17-811f-70afe39ff9bd,Memnarch,4.375,83.7858,Highly liquid,0.4464,4,True,0.4722,,,,0.0,93.4903,68.2587,,,False,2026-12-10
-1507,9416fd24-15a2-46d0-8b5f-55f5e7b65465,Leaf-Crowned Elder,5.12,83.7744,Highly liquid,0.4991,4,True,0.2802,,,,0.0,89.9863,73.8354,,,False,2026-12-10
-1508,352b64d2-2ae5-44ee-a64f-94932ef545d3,Dread Return,0.775,83.7735,Highly liquid,0.4961,4,True,0.3965,,,,0.0,91.6763,71.1289,,,False,2026-12-10
+1426,32e60fb4-e841-4f82-9c83-5e63766e8e6f,Spellstutter Sprite,4.61,84.1875,Highly liquid,0.4991,4,True,0.165,,,,0.0,89.9863,74.9093,,,False,2026-12-10
+1427,3405c8a9-a8d6-4b45-9b64-94141076603b,Wavebreak Hippocamp,3.18,84.184,Highly liquid,0.4987,4,True,0.2116,,,,0.0,90.1788,74.5923,,,False,2026-12-10
+1428,3b1c6c1e-e298-4f45-8ab7-e0bb5358e11f,"Torsten, Founder of Benalia",2.035,84.1696,Highly liquid,0.4978,4,True,0.3035,,,,0.0,90.8247,73.5215,,,False,2026-12-10
+1429,b194f277-5045-4391-8b48-d555a6d657a7,The Lord of Pain,10.3,84.1667,Highly liquid,0.4345,4,True,0.5144,,,,0.0,95.1909,66.5279,,,False,2026-12-10
+1430,c022b5df-1d85-44c0-94a1-d01b345b845b,Bureau Headmaster,4.865,84.157,Highly liquid,0.4927,4,True,0.397,,,,0.0,92.3038,71.1221,,,False,2026-12-10
+1431,8fd7503b-e722-49a7-a8ac-786e7354bc95,B.F.M. (Big Furry Monster),14.42,84.1353,Highly liquid,0.4398,4,True,0.4926,,,,0.0,94.5977,67.3955,,,False,2026-12-10
+1432,7140d726-0136-43af-84b5-85005a66a186,Metamorphosis,7.63,84.1337,Highly liquid,0.4927,4,True,0.3979,,,,0.0,92.3038,71.0616,,,False,2026-12-10
+1433,cd3d79e9-c72e-4321-bca1-54505d51331a,Conduit of Ruin,4.44,84.1286,Highly liquid,0.4493,4,True,0.4315,,,,0.0,93.0474,69.8585,,,False,2026-12-10
+1434,93b91d18-6acf-42e5-9a31-bc6e01f90c1f,Hadana's Climb // Winged Temple of Orazca,2.805,84.125,Highly liquid,0.4986,4,True,0.2465,,,,0.0,90.3027,74.2407,,,False,2026-12-10
+1435,5cb495a2-c683-4066-b6ee-d0b7d8843cb9,Aerathi Berserker,2.44,84.1176,Highly liquid,0.498,4,True,0.295,,,,0.0,90.6718,73.6309,,,False,2026-12-10
+1436,c304777a-39a9-4a2a-8cec-8116afb34c5b,Thalakos Deceiver,4.56,84.1106,Highly liquid,0.4438,4,True,0.4672,,,,0.0,93.8937,68.4577,,,False,2026-12-10
+1437,ad95eac2-5b48-4102-9988-a6d7b1ec30e0,Patriar's Seal,4.37,84.1015,Highly liquid,0.4493,4,True,0.4336,,,,0.0,93.0474,69.7881,,,False,2026-12-10
+1438,caf89756-fb78-4e58-a730-001393ffa0a8,Deathbringer Liege,1.435,84.0995,Highly liquid,0.4975,4,True,0.3259,,,,0.0,90.9961,73.0649,,,False,2026-12-10
+1439,2a521811-7106-4531-b69c-631e207b8988,Chancellor of the Tangle,1.255,84.0969,Highly liquid,0.4966,4,True,0.3514,,,,0.0,91.3889,72.4296,,,False,2026-12-10
+1440,2e420001-2b3d-4eb7-b01c-3a49d5e241c2,Rabble Rousing,0.94,84.0955,Highly liquid,0.4966,4,True,0.3517,,,,0.0,91.3889,72.4259,,,False,2026-12-10
+1441,8fcf50cd-e6d0-4516-850f-d42ee75dcc3a,Expedition Map,1.79,84.0917,Highly liquid,0.4982,4,True,0.2837,,,,0.0,90.5347,73.7829,,,False,2026-12-10
+1442,d73191d8-6f94-4fba-acd2-2d0490e3ac00,The Balrog of Moria,6.635,84.0884,Highly liquid,0.4393,4,True,0.5006,,,,0.0,94.7242,67.0711,,,False,2026-12-10
+1443,21338b71-37f5-4121-9b84-565025ebcd17,Black Market,5.1,84.0851,Highly liquid,0.4464,4,True,0.4527,,,,0.0,93.4903,69.0367,,,False,2026-12-10
+1444,2bfc7467-1316-43d3-9ca6-ff36cc2de607,Kor Spiritdancer,1.58,84.08,Highly liquid,0.4975,4,True,0.3281,,,,0.0,90.9961,73.0142,,,False,2026-12-10
+1445,de6e4aa2-23f1-46e5-a061-05522944e0c6,For the Common Good,4.885,84.0755,Highly liquid,0.4991,4,True,0.208,,,,0.0,89.9863,74.6183,,,False,2026-12-10
+1446,3ee451e7-2b2f-4ce7-af96-540bba555c60,King of the Oathbreakers,2.71,84.0615,Highly liquid,0.4983,4,True,0.2754,,,,0.0,90.4108,73.9027,,,False,2026-12-10
+1447,ecc435e2-deb1-420a-a79f-01dd08747314,Pyroblast,4.43,84.0427,Highly liquid,0.4927,4,True,0.4055,,,,0.0,92.3038,70.8249,,,False,2026-12-10
+1448,2f533667-e29b-4bec-897a-e7a9eee08314,Hullbreacher,2.275,84.037,Highly liquid,0.4982,4,True,0.2941,,,,0.0,90.5347,73.6407,,,False,2026-12-10
+1449,560a5452-0dc3-421d-bf16-8843a35dae6f,Legion Loyalist,4.495,84.0316,Highly liquid,0.4464,4,True,0.456,,,,0.0,93.4903,68.8976,,,False,2026-12-10
+1450,615927c2-3fb0-4e64-a1a7-55fb56de1423,Soul Shatter,3.91,84.0237,Highly liquid,0.4927,4,True,0.4079,,,,0.0,92.3038,70.7755,,,False,2026-12-10
+1451,b2cefcd6-4b81-479c-86ff-1695b836972c,"Kruphix, God of Horizons",3.18,84.0157,Highly liquid,0.4987,4,True,0.2533,,,,0.0,90.1788,74.1548,,,False,2026-12-10
+1452,3d3eb043-8ce6-461a-b8bc-67f0ba6cd580,"Taeko, the Patient Avalanche",2.405,84.0131,Highly liquid,0.4986,4,True,0.2712,,,,0.0,90.3027,73.9497,,,False,2026-12-10
+1453,bccd8298-e056-4b91-b090-408c75467b92,Ritual of the Machine,7.58,84.0089,Highly liquid,0.4942,4,True,0.3906,,,,1.0,91.9426,71.3149,,,False,2026-12-10
+1454,0dc4bf39-67d6-44e5-8993-dd18b20cfdee,Ultima Weapon,4.615,84.0049,Highly liquid,0.4927,4,True,0.4095,,,,0.0,92.3038,70.7267,,,False,2026-12-10
+1455,89b24b5f-d837-4274-8877-8ff7dc2708ba,"Drana, Liberator of Malakir",1.89,84.0047,Highly liquid,0.4978,4,True,0.3248,,,,0.0,90.8247,73.0927,,,False,2026-12-10
+1456,dda8bf18-9396-45e6-829c-8691f49f7290,Dramatic Entrance,1.785,84.0044,Highly liquid,0.4975,4,True,0.3369,,,,0.0,90.9961,72.8177,,,False,2026-12-10
+1457,bd56225e-8c80-4328-9ca0-0fff4969573d,Battlemage's Bracers,4.425,84.0025,Highly liquid,0.4992,4,True,0.1767,,,,0.0,89.7279,74.842,,,False,2026-12-10
+1458,33e88072-3840-4090-8d0b-7fb38279e150,"Megatron, Tyrant // Megatron, Destructive Force",1.535,83.9954,Highly liquid,0.4966,4,True,0.3612,,,,0.0,91.3889,72.1658,,,False,2026-12-10
+1459,a7043fbd-1dfd-42cf-be4b-cc343d0949e5,"Yuriko, the Tiger's Shadow",3.025,83.9953,Highly liquid,0.4987,4,True,0.2582,,,,0.0,90.1788,74.1017,,,False,2026-12-10
+1460,08e90e85-4103-4acb-a8a7-e1329b460aa7,Brightstone Ritual,2.385,83.994,Highly liquid,0.4982,4,True,0.3024,,,,0.0,90.5347,73.5289,,,False,2026-12-10
+1461,112322ad-8f66-4cd4-98a1-f425d61a69ce,True-Name Nemesis,2.645,83.9924,Highly liquid,0.4986,4,True,0.2759,,,,0.0,90.3027,73.8959,,,False,2026-12-10
+1462,6168fab8-ca10-4720-80b3-f910a87a1155,"Sliv-Mizzet, Hivemind",18.69,83.9883,Highly liquid,0.3798,4,True,0.6925,,,,0.0,98.9506,60.0485,,,False,2026-12-10
+1463,54ca5904-9099-497a-9684-101656025487,"Terra, Magical Adept // Esper Terra",2.275,83.9805,Highly liquid,0.4978,4,True,0.3273,,,,0.0,90.8247,73.0296,,,False,2026-12-10
+1464,73b3682f-396a-4ebe-aaac-6ce3ee36283a,Weatherlight,2.335,83.97,Highly liquid,0.4982,4,True,0.3069,,,,0.0,90.5347,73.4665,,,False,2026-12-10
+1465,367d4cf2-270f-4236-af10-7d5e8ea8c9fe,Persist,5.365,83.9626,Highly liquid,0.4992,4,True,0.1933,,,,0.0,89.7279,74.7382,,,False,2026-12-10
+1466,99e3b8ee-29e3-41de-af31-a4e8800c4619,Symbiotic Wurm,3.06,83.9591,Highly liquid,0.4986,4,True,0.2818,,,,0.0,90.3027,73.8094,,,False,2026-12-10
+1467,782dcbc4-5a11-42f5-b8d9-4572e36d45b3,Summoner's Pact,4.435,83.9553,Highly liquid,0.4992,4,True,0.1958,,,,0.0,89.7279,74.719,,,False,2026-12-10
+1468,8241277d-654f-4985-9d49-a22c1e59eec2,Zombie Apocalypse,0.955,83.9432,Highly liquid,0.4961,4,True,0.3815,,,,0.0,91.6763,71.5701,,,False,2026-12-10
+1469,536c1112-694f-42f8-a7b1-604389e54a95,"Chandra, the Firebrand",1.06,83.9265,Highly liquid,0.4961,4,True,0.3826,,,,0.0,91.6763,71.5269,,,False,2026-12-10
+1470,f7f78825-10d6-441a-ae26-51b77cc271cd,Hexplate Wallbreaker,6.135,83.9248,Highly liquid,0.4992,4,True,0.115,,,,0.0,89.4405,75.0996,,,False,2026-12-10
+1471,c13079d5-6749-43e5-a8ee-ef3af31ff679,Blast-Furnace Hellkite,6.3,83.9179,Highly liquid,0.4992,4,True,0.1204,,,,0.0,89.4405,75.0817,,,False,2026-12-10
+1472,cdada8f0-d001-485c-a245-5e1c1ab748ab,Young Wei Recruits,2.035,83.9156,Highly liquid,0.3719,4,True,0.718,,,,0.0,99.2196,59.4294,,,False,2026-12-10
+1473,65c32889-3d70-449f-af76-05385c78c5a9,Evercoat Ursine,1.775,83.9151,Highly liquid,0.498,4,True,0.3243,,,,0.0,90.6718,73.1044,,,False,2026-12-10
+1474,30bb01c1-9253-4251-80e7-fb8236b3d858,"Chandra, Spark Hunter",3.245,83.9121,Highly liquid,0.4987,4,True,0.2765,,,,0.0,90.1788,73.8854,,,False,2026-12-10
+1475,fffcb71f-e802-436e-917d-eaa6607ab74f,"Toralf, God of Fury // Toralf's Hammer",4.42,83.9008,Highly liquid,0.4992,4,True,0.2128,,,,0.0,89.7279,74.5775,,,False,2026-12-10
+1476,4cd82c7a-86df-4d29-b578-c009208c0d4b,Agent of Treachery,4.29,83.8967,Highly liquid,0.4438,4,True,0.481,,,,0.0,93.8937,67.9016,,,False,2026-12-10
+1477,417b9d9c-0a67-4554-a275-a6ae15a04bfb,"Seifer, Balamb Rival",3.055,83.8932,Highly liquid,0.3992,4,True,0.6476,,,,0.0,97.9751,61.3622,,,False,2026-12-10
+1478,6052822d-47a2-4d69-a32d-40cdd600d7a9,"Oona, Queen of the Fae",1.15,83.8878,Highly liquid,0.4961,4,True,0.3864,,,,0.0,91.6763,71.4261,,,False,2026-12-10
+1479,75fffc1b-db65-4c6b-9503-db50fccb837c,Broken Dam,8.095,83.8873,Highly liquid,0.4618,4,True,0.4276,,,,0.0,92.5596,70.0117,,,False,2026-12-10
+1480,01c2b66a-66d1-4282-a078-b1fa737c57f4,Pir's Whim,1.91,83.8785,Highly liquid,0.4983,4,True,0.3093,,,,0.0,90.4108,73.4269,,,False,2026-12-10
+1481,d75b2b8e-05c9-47da-b359-a867256d78ea,Insidious Roots,1.965,83.87,Highly liquid,0.4983,4,True,0.3108,,,,0.0,90.4108,73.4047,,,False,2026-12-10
+1482,0b64da77-ca1c-427b-b48b-b919f0fe08e9,"Gregor, Shrewd Magistrate",4.625,83.8669,Highly liquid,0.4991,4,True,0.2609,,,,0.0,89.9863,74.0758,,,False,2026-12-10
+1483,5bc66b2d-a93c-449d-a090-b61e1613aa15,Polymorphist's Jest,5.55,83.861,Highly liquid,0.4494,4,True,0.4436,,,,0.0,92.8892,69.4161,,,False,2026-12-10
+1484,2c10cae2-951a-4f4f-94e4-8713b58d07dd,Pyrite Spellbomb,4.65,83.86,Highly liquid,0.4991,4,True,0.2626,,,,0.0,89.9863,74.0578,,,False,2026-12-10
+1485,1c06c093-18ab-49e6-a82d-38e826d25016,Harmonic Sliver,0.98,83.859,Highly liquid,0.4961,4,True,0.3891,,,,0.0,91.6763,71.3514,,,False,2026-12-10
+1486,84e7be36-b8cd-4111-a91b-3628f421d5d5,Murmuration,1.71,83.8442,Highly liquid,0.4975,4,True,0.3526,,,,0.0,90.9961,72.4012,,,False,2026-12-10
+1487,a2b48695-f7d7-42ce-a8a0-2a723428542a,Darkslick Shores,2.725,83.8437,Highly liquid,0.4987,4,True,0.2893,,,,0.0,90.1788,73.7075,,,False,2026-12-10
+1488,65986c1b-8e51-4604-b685-d82fa7d1263a,Skullclamp,5.995,83.8435,Highly liquid,0.4992,4,True,0.1694,,,,0.0,89.4405,74.8883,,,False,2026-12-10
+1489,902a7588-602c-456f-8250-c94f35e56d3a,Norwood Priestess,32.99,83.8412,Highly liquid,0.4908,4,True,0.4268,,,,0.0,92.4568,70.0562,,,False,2026-12-10
+1490,53ee4254-fef7-49ec-aafc-0320987764e6,Kynaios and Tiro of Meletis,5.745,83.8388,Highly liquid,0.4992,4,True,0.171,,,,0.0,89.4405,74.876,,,False,2026-12-10
+1491,86ec0b56-497f-481c-a03a-c4e64e8e7404,Searslicer Goblin,1.73,83.8381,Highly liquid,0.4978,4,True,0.343,,,,0.0,90.8247,72.6595,,,False,2026-12-10
+1492,c5229c17-b7be-4b05-b683-f2277edc4849,Enlightened Tutor,23.32,83.8377,Highly liquid,0.4883,4,True,0.4282,,,,0.0,92.4963,69.9839,,,False,2026-12-10
+1493,abaddcce-9039-4b4e-baf8-fdab304b5c52,Sword of Hours,4.305,83.8338,Highly liquid,0.4991,4,True,0.2675,,,,0.0,89.9863,73.9899,,,False,2026-12-10
+1494,89eb4c39-35ae-405b-8af4-779880cb11c9,The Masamune,5.08,83.8317,Highly liquid,0.4992,4,True,0.2315,,,,0.0,89.7279,74.3977,,,False,2026-12-10
+1495,d2aaf485-8c74-4a27-b80b-f600c20d8b9c,"Hokori, Dust Drinker",1.74,83.8307,Highly liquid,0.4972,4,True,0.3638,,,,0.0,91.178,72.075,,,False,2026-12-10
+1496,40b36bc6-c185-4bda-99e7-0118953c2c97,Yavimaya Coast,8.215,83.828,Highly liquid,0.4162,4,True,0.6051,,,,0.0,96.9442,62.8421,,,False,2026-12-10
+1497,de83b1a4-0ce0-4cc1-aff3-6d0239d92302,Hostile Investigator,2.465,83.8194,Highly liquid,0.4987,4,True,0.2937,,,,0.0,90.1788,73.6445,,,False,2026-12-10
+1498,aa2da79c-b36c-4120-8d7d-f5571e87e45e,Blood Tribute,4.44,83.8193,Highly liquid,0.4927,4,True,0.4227,,,,0.0,92.3038,70.2441,,,False,2026-12-10
+1499,9097457c-ceb3-4944-8f01-c28ddefbb270,Eightfold Maze,32.125,83.8152,Highly liquid,0.3999,4,True,0.6392,,,,0.0,97.6772,61.6359,,,False,2026-12-10
+1500,eedd5a17-d0fe-4a13-8f2c-f343bfa43f92,Shard of the Nightbringer,5.095,83.8062,Highly liquid,0.4992,4,True,0.2375,,,,0.0,89.7279,74.3316,,,False,2026-12-10
+1501,8dcd7e2b-75a9-476a-a0a0-798613e8dad6,"Sauron, the Necromancer",6.435,83.8041,Highly liquid,0.4993,4,True,0.0732,,,,0.0,89.1927,75.1824,,,False,2026-12-10
+1502,9df60bb7-2dd4-4d22-b814-f52145356424,"Gríma, Saruman's Footman",6.98,83.8017,Highly liquid,0.4992,4,True,0.1868,,,,0.0,89.4405,74.7796,,,False,2026-12-10
+1503,0334a2f8-a74a-44c9-ba64-d9b7fabe160c,Cosmic Spider-Man,4.585,83.7986,Highly liquid,0.4991,4,True,0.2757,,,,0.0,89.9863,73.8984,,,False,2026-12-10
+1504,c2679c32-a23d-4953-bb48-b46580439ce2,Bontu the Glorified,2.045,83.7861,Highly liquid,0.498,4,True,0.3388,,,,0.0,90.6718,72.7689,,,False,2026-12-10
+1505,52d8e70b-7e94-4e17-811f-70afe39ff9bd,Memnarch,4.375,83.7858,Highly liquid,0.4464,4,True,0.4722,,,,0.0,93.4903,68.2587,,,False,2026-12-10
+1506,9416fd24-15a2-46d0-8b5f-55f5e7b65465,Leaf-Crowned Elder,5.12,83.7744,Highly liquid,0.4991,4,True,0.2802,,,,0.0,89.9863,73.8354,,,False,2026-12-10
+1507,352b64d2-2ae5-44ee-a64f-94932ef545d3,Dread Return,0.775,83.7735,Highly liquid,0.4961,4,True,0.3965,,,,0.0,91.6763,71.1289,,,False,2026-12-10
+1508,5e060d58-4d6e-425c-b7d4-727669fcce5b,Buster Sword,47.335,83.7728,Highly liquid,0.3999,4,True,0.2276,0.3846,39.0,,0.0,97.5506,74.4317,67.8937,,False,2026-12-10
 1509,10f274f9-9044-447b-81c9-d4906ad9e6be,Illuminor Szeras,5.57,83.7694,Highly liquid,0.4992,4,True,0.1985,,,,0.0,89.4405,74.6955,,,False,2026-12-10
 1510,b03eb0c4-89a4-420d-8a23-1a868a07d9cf,Greater Realm of Preservation,4.09,83.7681,Highly liquid,0.4987,4,True,0.3041,,,,0.0,90.1788,73.511,,,False,2026-12-10
 1511,f1ae89ff-b23b-44b2-a30c-6f2ae3216189,Petra Sphinx,10.14,83.7637,Highly liquid,0.4497,4,True,0.4455,,,,0.0,92.7916,69.3191,,,False,2026-12-10
@@ -1774,174 +1774,174 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 1773,1099588c-cc26-4523-8bd2-90e1e1433f53,Overwhelming Splendor,6.205,82.7937,Highly liquid,0.4942,4,True,0.4747,,,,0.0,91.9426,68.1555,,,False,2026-12-10
 1774,1b704798-0c69-4c18-ac7e-42933ce90028,Pest Infestation,1.04,82.7929,Highly liquid,0.4961,4,True,0.4637,,,,0.0,91.6763,68.5794,,,False,2026-12-10
 1775,0e3a11f4-c880-4932-bc7e-7aea8a9472bc,Serpent Generator,13.485,82.7902,Highly liquid,0.4996,4,True,0.2584,,,,0.0,88.2224,74.0986,,,False,2026-12-10
-1776,3912d21e-1ebc-4a81-9dc9-f404248d564a,Fire Elemental,4.74,82.7887,Highly liquid,0.4987,4,True,0.4013,,,,0.0,90.1788,70.9646,,,False,2026-12-10
-1777,1d34e78e-4fe9-44e1-88d3-a98fd64555a9,Dread Cacodemon,3.56,82.7886,Highly liquid,0.4464,4,True,0.5337,,,,0.0,93.4903,65.666,,,False,2026-12-10
-1778,34b36022-0d93-48cc-a2cc-90ca4d65dc31,"Ghired, Mirror of the Wilds",1.22,82.7879,Highly liquid,0.498,4,True,0.4244,,,,0.0,90.6718,70.1736,,,False,2026-12-10
-1779,fbb70f54-8c33-4de0-b05c-f0bff9ffa6ce,Song of the Worldsoul,4.72,82.7846,Highly liquid,0.4993,4,True,0.3487,,,,0.0,89.1927,72.5316,,,False,2026-12-10
-1780,e3b4314b-e7a2-449a-af5a-817c8260adf1,Dinosaurs on a Spaceship,8.605,82.7842,Highly liquid,0.4996,4,True,0.26,,,,0.0,88.2224,74.0832,,,False,2026-12-10
-1781,cd9031e4-9f6f-4dd8-908e-dcf7b79438e5,Great Unclean One,4.315,82.7805,Highly liquid,0.4992,4,True,0.3621,,,,0.0,89.4405,72.1244,,,False,2026-12-10
-1782,837182db-1bf3-4a2c-bd01-1af9d9873561,Unsummon,13.3,82.7801,Highly liquid,0.4996,4,True,0.2403,,,,0.0,88.0774,74.3044,,,False,2026-12-10
-1783,e921839f-9d91-41a9-bc89-016af3c757aa,Consult the Star Charts,6.55,82.7765,Highly liquid,0.4995,4,True,0.3196,,,,0.0,88.7471,73.2237,,,False,2026-12-10
-1784,f00e4df1-13fb-4514-8abb-92954068689a,Tiamat,18.6,82.7763,Highly liquid,0.4997,4,True,0.051,,,,0.0,87.5105,75.2016,,,False,2026-12-10
-1785,51b114cd-c174-4d74-a854-07c68b41fc9d,Tainted Remedy,5.3,82.7759,Highly liquid,0.4942,4,True,0.4766,,,,0.0,91.9426,68.1092,,,False,2026-12-10
-1786,20582c7b-edd3-4189-98ec-8fabd39034b0,Mandate of Abaddon,3.98,82.7752,Highly liquid,0.4992,4,True,0.3625,,,,0.0,89.4405,72.1108,,,False,2026-12-10
-1787,8785f42f-87b9-4a0a-89ce-ea423649ba9c,Chain Lightning,20.385,82.7749,Highly liquid,0.4997,4,True,0.0571,,,,0.0,87.5105,75.1979,,,False,2026-12-10
-1788,cf0936ea-2741-43a4-ad6a-a1258b54945b,Aura Thief,7.285,82.7694,Highly liquid,0.4994,4,True,0.33,,,,0.0,88.8974,72.9647,,,False,2026-12-10
-1789,23af0a0a-1d12-47c7-b191-2bd3f84eea93,The Tenth Doctor,4.935,82.7638,Highly liquid,0.4992,4,True,0.3635,,,,0.0,89.4405,72.0811,,,False,2026-12-10
-1790,8eb7c0a5-6190-40de-b473-2d1daa3bbe28,Dualcaster Mage,3.995,82.7593,Highly liquid,0.4992,4,True,0.3642,,,,0.0,89.4405,72.0694,,,False,2026-12-10
-1791,8de3eabe-9a8f-4865-beef-a4888c081d39,Training Grounds,9.435,82.7593,Highly liquid,0.4996,4,True,0.2653,,,,0.0,88.2224,74.0183,,,False,2026-12-10
-1792,aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,Drannith Magistrate,14.345,82.7568,Highly liquid,0.4997,4,True,0.1445,,,,0.0,87.6028,75.0032,,,False,2026-12-10
-1793,aaf825b0-af0f-47a0-8b00-85f0614cef5d,Glowrider,4.495,82.7556,Highly liquid,0.4493,4,True,0.5189,,,,0.0,93.0474,66.2888,,,False,2026-12-10
-1794,91edef61-2487-405c-a3ec-67a814dfeff2,Spiritual Sanctuary,15.74,82.7517,Highly liquid,0.4997,4,True,0.2241,,,,1.0,87.9298,74.4669,,,False,2026-12-10
-1795,b7d3e234-0954-4422-96c0-cda91101faa3,Freestrider Lookout,1.475,82.751,Highly liquid,0.4978,4,True,0.4328,,,,0.0,90.8247,69.8332,,,False,2026-12-10
-1796,c7d8beb6-472c-4758-9876-e8cbf98f4f72,Faerie Macabre,7.4,82.7457,Highly liquid,0.4995,4,True,0.31,,,,0.0,88.5757,73.4177,,,False,2026-12-10
-1797,fd50d76c-7654-47b9-a5b6-d075874e4357,Damping Sphere,1.98,82.7451,Highly liquid,0.4978,4,True,0.4333,,,,0.0,90.8247,69.8177,,,False,2026-12-10
-1798,b653db44-ddae-44e8-8fa6-6af3232cd586,Railway Brawler,9.43,82.7406,Highly liquid,0.4996,4,True,0.2496,,,,0.0,88.0774,74.2018,,,False,2026-12-10
-1799,36c800cb-b1ca-4432-ad3c-4d8b90337f4c,Phyrexian Processor,0.75,82.738,Highly liquid,0.4961,4,True,0.468,,,,0.0,91.6763,68.4367,,,False,2026-12-10
-1800,feb00c6d-ff43-49bc-84d5-57e2d4651258,Swampbenders,0.71,82.7304,Highly liquid,0.4186,4,True,0.6676,,,,0.0,96.4802,60.7307,,,False,2026-12-10
-1801,06ef46c6-00ba-40e6-b866-d0095ab83749,Wave Goodbye,3.15,82.7304,Highly liquid,0.4991,4,True,0.397,,,,0.0,89.9863,71.1209,,,False,2026-12-10
-1802,65c0ab05-e740-4380-b39c-8bae9662f885,Impervious Greatwurm,4.36,82.7263,Highly liquid,0.4992,4,True,0.3679,,,,0.0,89.4405,71.9835,,,False,2026-12-10
-1803,2b8144a0-08d2-4c28-9fd7-5d90f90105e4,Bleachbone Verge,10.295,82.7204,Highly liquid,0.4997,4,True,0.2325,,,,0.0,87.9298,74.3853,,,False,2026-12-10
-1804,8b67d192-9a05-4a47-82ae-5fc4b7834d88,Berserk,11.985,82.7189,Highly liquid,0.4997,4,True,0.2328,,,,0.0,87.9298,74.3816,,,False,2026-12-10
-1805,da72a4bc-ce6f-4b72-bc66-2ee33cfa87df,"Jetmir, Nexus of Revels",10.545,82.7178,Highly liquid,0.4997,4,True,0.233,,,,0.0,87.9298,74.3785,,,False,2026-12-10
-1806,7dec219b-96d1-4d4c-b3ac-15eda9d2ccc6,"Okaun, Eye of Chaos",3.84,82.7168,Highly liquid,0.4993,4,True,0.3543,,,,0.0,89.1927,72.3555,,,False,2026-12-10
-1807,2172b724-9004-488e-88d3-a5fc48c50e41,Demonic Torment,6.005,82.7147,Highly liquid,0.4993,4,True,0.3547,,,,0.0,89.1927,72.3499,,,False,2026-12-10
-1808,ee579a32-a048-4335-b966-231ba731cdea,Phyrexian Arena,7.185,82.7122,Highly liquid,0.4996,4,True,0.2958,,,,0.0,88.3938,73.6216,,,False,2026-12-10
-1809,61586052-7d69-489c-84c4-0359228d131b,"Gogo, Master of Mimicry",7.75,82.7093,Highly liquid,0.4996,4,True,0.2966,,,,0.0,88.3938,73.6142,,,False,2026-12-10
-1810,ceef2d5a-77ea-4e56-9806-fd1a2d5be400,Archon of Emeria,1.825,82.6991,Highly liquid,0.4432,4,True,0.5629,,,,0.0,94.0519,64.5346,,,False,2026-12-10
-1811,9f148f1f-53c5-477d-ba91-a2415db65adf,Evershrike,0.84,82.6976,Highly liquid,0.4966,4,True,0.46,,,,0.0,91.3889,68.7914,,,False,2026-12-10
-1812,34ef174e-1b3d-43d5-9f72-3d35befbdd7f,"Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",3.355,82.6971,Highly liquid,0.4991,4,True,0.3989,,,,0.0,89.9863,71.0344,,,False,2026-12-10
-1813,edd8d1e8-be43-4c38-bb3a-83081fbaf0b5,Thoughtseize,7.62,82.6967,Highly liquid,0.4996,4,True,0.2989,,,,0.0,88.3938,73.5814,,,False,2026-12-10
-1814,b1305916-53cc-4021-897e-bbefc65dce78,Springleaf Parade,9.035,82.696,Highly liquid,0.4996,4,True,0.2596,,,,0.0,88.0774,74.0856,,,False,2026-12-10
-1815,6385fd0d-256d-4400-9319-afa8170024db,Culling the Weak,10.59,82.6914,Highly liquid,0.4997,4,True,0.2397,,,,0.0,87.9298,74.3099,,,False,2026-12-10
-1816,7695ef41-fa58-4890-b3fe-de5751831d8e,Mirror of Galadriel,9.93,82.6855,Highly liquid,0.4996,4,True,0.2624,,,,0.0,88.0774,74.0585,,,False,2026-12-10
-1817,877c34ca-6eff-42ce-b4d7-8a2071d0290a,Blood Oath,1.55,82.6847,Highly liquid,0.4972,4,True,0.4505,,,,0.0,91.178,69.0954,,,False,2026-12-10
-1818,0f8b97fe-3e5e-47c2-9a9d-7f77482aa159,"Azami, Lady of Scrolls",16.105,82.6769,Highly liquid,0.4997,4,True,0.2216,,,,0.0,87.7927,74.4916,,,False,2026-12-10
-1819,be2a4595-4378-4af8-8368-e3b2bb3cb5bb,Alliance of Arms,10.7,82.6747,Highly liquid,0.4996,4,True,0.2827,,,,0.0,88.2224,73.7983,,,False,2026-12-10
-1820,4013b4c2-c9ed-4d14-90f0-97214ec1fded,Contamination,15.44,82.6734,Highly liquid,0.4997,4,True,0.2059,,,,0.0,87.6951,74.6387,,,False,2026-12-10
-1821,edb8a6d6-9e25-4048-a842-e854eece42c2,Hibernation Sliver,1.175,82.6726,Highly liquid,0.4975,4,True,0.445,,,,0.0,90.9961,69.3549,,,False,2026-12-10
-1822,49471b65-be9d-4ded-b2e5-dfc81b306b54,"Brimaz, King of Oreskos",7.39,82.672,Highly liquid,0.4996,4,True,0.3037,,,,0.0,88.3938,73.5172,,,False,2026-12-10
-1823,c91b0dd5-4c63-49a5-95bf-c342b6ff2076,Vraska Joins Up,1.935,82.6702,Highly liquid,0.4982,4,True,0.4259,,,,0.0,90.5347,70.0871,,,False,2026-12-10
-1824,40eb9904-dea3-47cf-963a-04821f98ba64,The Black Gate,10.765,82.67,Highly liquid,0.4997,4,True,0.2237,,,,0.0,87.7927,74.4737,,,False,2026-12-10
-1825,07c82cde-f00d-4454-9df4-9286e344c9bb,"Muxus, Goblin Grandee",9.95,82.6626,Highly liquid,0.4996,4,True,0.2847,,,,0.0,88.2224,73.7668,,,False,2026-12-10
-1826,48b9c510-03ed-41cb-8c17-16110d447490,Ramirez DePietro,3.685,82.6614,Highly liquid,0.4991,4,True,0.4025,,,,0.0,89.9863,70.9417,,,False,2026-12-10
-1827,26a623a1-60c9-47e3-af96-616e29551865,"Mishra, Claimed by Gix",7.42,82.6561,Highly liquid,0.4995,4,True,0.3212,,,,0.0,88.5757,73.1847,,,False,2026-12-10
-1828,b3122a15-c7ab-40f1-9632-f5fbc4484c59,Karplusan Minotaur,5.075,82.6526,Highly liquid,0.4494,4,True,0.5196,,,,0.0,92.8892,66.274,,,False,2026-12-10
-1829,3e229329-65e4-4240-959a-b97b26908c0e,From the Ashes,1.905,82.6498,Highly liquid,0.498,4,True,0.4334,,,,0.0,90.6718,69.8146,,,False,2026-12-10
-1830,d12d4b54-a13a-46ba-b176-3aaa453ce3e2,Tajuru Preserver,3.615,82.6462,Highly liquid,0.4992,4,True,0.3906,,,,0.0,89.7279,71.3155,,,False,2026-12-10
-1831,95aae5ba-7634-4cad-a0be-496c3398fa3c,Permission Denied,13.465,82.6451,Highly liquid,0.4997,4,True,0.214,,,,0.0,87.6951,74.5651,,,False,2026-12-10
-1832,7c06a368-3306-48e0-825e-a8fdc81fa343,Biophagus,13.69,82.6416,Highly liquid,0.4997,4,True,0.1977,,,,0.0,87.6028,74.7036,,,False,2026-12-10
-1833,39213de3-6a4a-4879-a7f9-70f45013765e,Everybody Lives!,20.045,82.6414,Highly liquid,0.4997,4,True,0.1511,,,,0.0,87.4288,74.9816,,,False,2026-12-10
-1834,d3df7128-31dd-4d71-90be-87e2e9ff51b4,Dust Bowl,3.175,82.6397,Highly liquid,0.4987,4,True,0.4128,,,,0.0,90.1788,70.5771,,,False,2026-12-10
-1835,17c2a962-994a-49f1-8c4e-ebcc43c3c92a,Wrathful Red Dragon,15.345,82.6395,Highly liquid,0.4997,4,True,0.152,,,,0.0,87.4288,74.9767,,,False,2026-12-10
-1836,da350f46-6d6e-4257-8f4f-77769c442d0c,Spiritual Focus,7.72,82.6333,Highly liquid,0.4942,4,True,0.4848,,,,0.0,91.9426,67.7384,,,False,2026-12-10
-1837,6f98c1eb-0f52-4d21-a266-e8d52f98c1b3,Molten Psyche,4.005,82.6327,Highly liquid,0.4464,4,True,0.5448,,,,0.0,93.4903,65.2606,,,False,2026-12-10
-1838,273f5483-b67e-4dd6-bba8-c0a047fa34d7,Crackle with Power,8.11,82.6319,Highly liquid,0.4996,4,True,0.2905,,,,0.0,88.2224,73.6871,,,False,2026-12-10
-1839,dcc29e59-341c-4175-aa54-f535e2c3e355,Sokka's Charge,7.125,82.6283,Highly liquid,0.4996,4,True,0.3109,,,,0.0,88.3938,73.4035,,,False,2026-12-10
-1840,a1ab033f-9605-4ca2-a98b-c0b2e1599609,Bronze Tablet,9.31,82.6264,Highly liquid,0.4994,4,True,0.3458,,,,0.0,88.8974,72.5928,,,False,2026-12-10
-1841,844c1024-db80-4287-9770-3b10e53d0fc8,Glorious Sunrise,4.74,82.6251,Highly liquid,0.4992,4,True,0.3924,,,,0.0,89.7279,71.2605,,,False,2026-12-10
-1842,868e6e68-4367-4073-a864-235d5961ae56,Darkbore Pathway // Slitherbore Pathway,6.48,82.6216,Highly liquid,0.4995,4,True,0.3247,,,,0.0,88.5757,73.0951,,,False,2026-12-10
-1843,bc842838-1993-4480-b8fe-f9d9f2dee7a4,Alrund's Epiphany,3.44,82.6198,Highly liquid,0.4992,4,True,0.3929,,,,0.0,89.7279,71.2469,,,False,2026-12-10
-1844,f6747295-d21d-40d7-bc70-baa4a37ae668,Gimli of the Glittering Caves,11.575,82.6184,Highly liquid,0.4997,4,True,0.2365,,,,0.0,87.7927,74.3396,,,False,2026-12-10
-1845,f1c2dbe2-fbe0-4058-bdf1-91d1b1832786,Dauthi Voidwalker,10.745,82.6158,Highly liquid,0.4997,4,True,0.2372,,,,0.0,87.7927,74.3328,,,False,2026-12-10
-1846,06eb8b90-aad8-41c1-bbc5-85ded2fe76bc,Mystic Decree,1.11,82.6118,Highly liquid,0.4961,4,True,0.4767,,,,1.0,91.6763,68.1086,,,False,2026-12-10
-1847,fda61506-ed79-47fd-badd-639185297913,Smokestack,11.235,82.6035,Highly liquid,0.4996,4,True,0.2795,,,,0.0,88.0774,73.8453,,,False,2026-12-10
-1848,fa716557-8e75-4617-8310-ab23a9ca1af1,"Slicer, Hired Muscle // Slicer, High-Speed Antagonist",6.395,82.6031,Highly liquid,0.4995,4,True,0.3267,,,,0.0,88.5757,73.0469,,,False,2026-12-10
-1849,7c777a41-e40a-4b40-96bf-8ddd5c12924c,Dictate of Erebos,16.375,82.6029,Highly liquid,0.4998,4,True,0.1533,,,,0.0,87.3708,74.9742,,,False,2026-12-10
-1850,fc467fe5-85ab-4c95-8d21-49096778b107,Apex Altisaur,9.85,82.6008,Highly liquid,0.4997,4,True,0.261,,,,0.0,87.9298,74.0745,,,False,2026-12-10
-1851,503094aa-6f8f-42c1-ad5a-9305934e5f0c,"Myrel, Shield of Argive",17.22,82.5995,Highly liquid,0.4998,4,True,0.136,,,,0.0,87.3286,75.0329,,,False,2026-12-10
-1852,6789a170-f2c5-4fc0-8a45-2b2361e67410,Chord of Calling,23.61,82.5987,Highly liquid,0.4998,4,True,0.0814,,,,0.0,87.2416,75.1701,,,False,2026-12-10
-1853,e7c67480-1816-4071-9eab-a1d1b535a344,"Comet, Stellar Pup",3.445,82.5939,Highly liquid,0.4992,4,True,0.3951,,,,0.0,89.7279,71.1796,,,False,2026-12-10
-1854,f4350c4e-7e53-4401-b889-14bed27bee9c,Grafted Exoskeleton,7.385,82.5903,Highly liquid,0.4994,4,True,0.3493,,,,0.0,88.8974,72.4988,,,False,2026-12-10
-1855,591ce7dc-8407-43ed-acfc-e3d8fd547125,Nomad Mythmaker,3.785,82.5878,Highly liquid,0.4993,4,True,0.3662,,,,0.0,89.1927,72.02,,,False,2026-12-10
-1856,b86ba0aa-89f3-4924-b3c4-f7ca44468e9b,Mai and Zuko,5.295,82.5864,Highly liquid,0.4993,4,True,0.3663,,,,0.0,89.1927,72.0163,,,False,2026-12-10
-1857,499dceab-1890-49c8-b35d-b059a1dc950f,Stuffy Doll,4.73,82.5859,Highly liquid,0.4993,4,True,0.3664,,,,0.0,89.1927,72.015,,,False,2026-12-10
-1858,301af2b2-e2f7-4220-a3f5-7702fb62664a,"Bumi, Eclectic Earthbender",8.025,82.5839,Highly liquid,0.4996,4,True,0.3002,,,,0.0,88.2224,73.5623,,,False,2026-12-10
-1859,ec77d23b-0165-450d-9aae-73b755163753,Rat Colony,4.85,82.5828,Highly liquid,0.4994,4,True,0.3585,,,,0.0,89.0371,72.256,,,False,2026-12-10
-1860,fc7b46af-6c07-455a-99c7-f1bccaa2a5f4,Kederekt Parasite,8.215,82.5794,Highly liquid,0.4996,4,True,0.301,,,,0.0,88.2224,73.5505,,,False,2026-12-10
-1861,a74e41b4-6284-453c-a586-d575735dca65,Emergent Woodwurm,3.27,82.5771,Highly liquid,0.4992,4,True,0.3962,,,,0.0,89.7279,71.1357,,,False,2026-12-10
-1862,68b41a04-8cb0-4edf-b488-a219494453ae,"Varragoth, Bloodsky Sire",3.565,82.5764,Highly liquid,0.4992,4,True,0.3962,,,,0.0,89.7279,71.1339,,,False,2026-12-10
-1863,48534bbf-06b6-46a0-8a86-b14f38caee58,"Sin, Unending Cataclysm",0.995,82.5744,Highly liquid,0.4975,4,True,0.4503,,,,0.0,90.9961,69.0997,,,False,2026-12-10
-1864,384c61f2-17ed-4c7a-8722-e0a05e9dcaf9,Psychotrope Thallid,4.68,82.5741,Highly liquid,0.4942,4,True,0.4876,,,,0.0,91.9426,67.5846,,,False,2026-12-10
-1865,72aef1d8-11df-4bc2-af83-907b05df73a8,Grim Haruspex,10.36,82.5663,Highly liquid,0.4995,4,True,0.3307,,,,0.0,88.5757,72.9512,,,False,2026-12-10
-1866,17e905ca-c0bd-473d-95a7-e180ba5fea43,Mirror Entity,1.88,82.5661,Highly liquid,0.4978,4,True,0.4452,,,,0.0,90.8247,69.3524,,,False,2026-12-10
-1867,44f3241f-af82-4f2e-b15d-7f279bf6e816,Umbral Mantle,9.375,82.5654,Highly liquid,0.4996,4,True,0.3039,,,,0.0,88.2224,73.5141,,,False,2026-12-10
-1868,70dbe8a9-505d-41c2-9b5b-a991d13ab459,Child of Alara,1.54,82.5625,Highly liquid,0.4975,4,True,0.4515,,,,0.0,90.9961,69.0688,,,False,2026-12-10
-1869,3d6314b5-3ace-4793-9549-7b17db2a735d,Sunastian Falconer,2.34,82.5616,Highly liquid,0.4975,4,True,0.4516,,,,0.0,90.9961,69.0663,,,False,2026-12-10
-1870,bc0daba2-c51c-44b0-a4a3-806f2acd9aa6,Displaced Dinosaurs,14.045,82.5614,Highly liquid,0.4996,4,True,0.2873,,,,0.0,88.0774,73.7359,,,False,2026-12-10
-1871,a731e87b-8d99-4b64-8ee3-8e540d652366,Malakir Rebirth // Malakir Mire,12.415,82.5565,Highly liquid,0.4997,4,True,0.2224,,,,0.0,87.6028,74.4823,,,False,2026-12-10
-1872,e4fe33e7-b952-4152-8c83-81d948756d2f,Sliver Hivelord,14.905,82.5553,Highly liquid,0.4997,4,True,0.207,,,,0.0,87.5105,74.6269,,,False,2026-12-10
-1873,9640225a-8f31-495f-b9de-53ed348ff24b,Arbor Adherent,3.235,82.5521,Highly liquid,0.4992,4,True,0.3977,,,,0.0,89.7279,71.0708,,,False,2026-12-10
-1874,3d92e5ce-9d30-4203-9f84-6c36117440cf,Spellweaver Volute,0.86,82.5478,Highly liquid,0.4966,4,True,0.4682,,,,0.0,91.3889,68.4021,,,False,2026-12-10
-1875,52232aad-e4ca-4551-8c8d-c69a3b6b49c7,The Immortal Sun,13.83,82.5472,Highly liquid,0.4997,4,True,0.2091,,1.0,,0.0,87.5105,74.6059,,,False,2026-12-10
-1876,6299d18e-a6a7-414c-85c0-d57a8e7d2627,Passionate Archaeologist,15.375,82.5418,Highly liquid,0.4998,4,True,0.1814,,,,0.0,87.3708,74.8154,,,False,2026-12-10
-1877,c56ea5ce-c8de-46c2-a8dd-bdd41467a28c,Enchanted Evening,5.425,82.5393,Highly liquid,0.4927,4,True,0.5036,,,,0.0,92.3038,66.916,,,False,2026-12-10
-1878,6d87415b-0618-48e1-9510-320c4611ecda,Withering Boon,9.19,82.5376,Highly liquid,0.4996,4,True,0.3082,,,,0.0,88.2224,73.4418,,,False,2026-12-10
-1879,27596982-f4ab-488f-a974-5b0404438504,Two-Headed Hellkite,7.075,82.5363,Highly liquid,0.4994,4,True,0.3541,,,,0.0,88.8974,72.3586,,,False,2026-12-10
-1880,8c45bf9d-a017-43bf-9e32-67810a8a217b,Talon Gates of Madara,28.145,82.5355,Highly liquid,0.4998,4,True,0.1132,,,,0.0,87.181,75.1027,,,False,2026-12-10
-1881,585eb5bc-5a3d-44d8-b593-1ff0d67f96a7,"Lightning, Army of One",21.86,82.5346,Highly liquid,0.4462,4,True,0.2014,0.5,6.0,,0.0,93.601,74.6739,70.2277,,False,2026-12-10
-1882,b019cc20-d32d-4cdf-80cc-eafb3f78db88,Conch Horn,3.12,82.5322,Highly liquid,0.4987,4,True,0.4207,,,,1.0,90.1788,70.2978,,,False,2026-12-10
-1883,958d71ff-c9f7-46f0-96ca-79e7f4d65a16,"Elesh Norn, Grand Cenobite",24.62,82.5315,Highly liquid,0.4998,4,True,0.1179,,,,0.0,87.181,75.0922,,,False,2026-12-10
-1884,c8de43a3-ebd3-4000-b343-a6ffed11d34d,Ignoble Hierarch,1.54,82.5286,Highly liquid,0.4982,4,True,0.4352,,,,0.0,90.5347,69.7188,,,False,2026-12-10
-1885,8ae98ef8-8f52-4877-a08c-1fae5514184e,Decanter of Endless Water,3.77,82.5267,Highly liquid,0.4992,4,True,0.3999,,,,0.0,89.7279,71.0047,,,False,2026-12-10
-1886,1cfc7b12-a595-492d-81ee-bd100ba7de6a,"Erebos, God of the Dead",11.145,82.5243,Highly liquid,0.4997,4,True,0.2774,,,,0.0,87.9298,73.8756,,,False,2026-12-10
-1887,0edf0988-9ed8-4fe6-aa47-4921870f05a8,Forethought Amulet,14.02,82.5235,Highly liquid,0.4996,4,True,0.3108,,,,1.0,88.2224,73.4053,,,False,2026-12-10
-1888,f3e213a4-ba5a-468a-93b3-c0a34e1bd725,Pact of Negation,16.875,82.5232,Highly liquid,0.4998,4,True,0.178,,,,0.0,87.3286,74.8346,,,False,2026-12-10
-1889,38a55562-1e2d-4240-9454-219a4a25d38d,Lord Windgrace,15.21,82.5213,Highly liquid,0.4997,4,True,0.2165,,,,0.0,87.5105,74.5386,,,False,2026-12-10
-1890,377179d5-ac83-4d34-b5b1-f3d8caa60f79,Subtlety,12.87,82.5182,Highly liquid,0.4997,4,True,0.2326,,,,0.0,87.6028,74.3829,,,False,2026-12-10
-1891,0222414f-98b5-458a-a0fd-831a66cd8b07,Tainted Isle,1.735,82.5177,Highly liquid,0.4986,4,True,0.4264,,,,0.0,90.3027,70.0618,,,False,2026-12-10
-1892,129476ae-9dab-4e04-8e8e-f249afd56ff9,"Maha, Its Feathers Night",28.875,82.5173,Highly liquid,0.4998,4,True,0.0971,,,,0.0,87.1282,75.1398,,,False,2026-12-10
-1893,37688720-03de-4eca-a82d-a0afe8d58adc,Baleful Strix,8.245,82.514,Highly liquid,0.4996,4,True,0.3242,,,,0.0,88.3938,73.1063,,,False,2026-12-10
-1894,b2fe6d17-d045-45c6-9ca2-21e73d2e38d2,Edward Kenway,7.74,82.5133,Highly liquid,0.4996,4,True,0.3124,,,,0.0,88.2224,73.3787,,,False,2026-12-10
-1895,62511d43-8eaf-405a-9c81-7bd593d3a01e,"Ygra, Eater of All",11.525,82.5119,Highly liquid,0.4997,4,True,0.262,,,,0.0,87.7927,74.0628,,,False,2026-12-10
-1896,f7e7b78c-c769-4720-8585-1874773eb342,Ziatora's Proving Ground,9.42,82.5081,Highly liquid,0.4997,4,True,0.2803,,,,0.0,87.9298,73.8335,,,False,2026-12-10
-1897,8b370db5-dfb9-4ea0-9017-bae3e767b041,Kjeldoran Outpost,8.64,82.5078,Highly liquid,0.4996,4,True,0.325,,,,1.0,88.3938,73.0902,,,False,2026-12-10
-1898,e69e8de4-b521-4888-8074-17f1efe2f345,Monument to Endurance,16.545,82.5002,Highly liquid,0.4998,4,True,0.1973,,,,0.0,87.3708,74.7073,,,False,2026-12-10
-1899,c640654c-487e-4a2c-aced-126ed835b78f,Unlicensed Hearse,0.775,82.4996,Highly liquid,0.4961,4,True,0.4833,,,,0.0,91.6763,67.8169,,,False,2026-12-10
-1900,7c9c3060-ca9d-4868-84c6-2a95b0fa8885,Mirror Gallery,9.375,82.4988,Highly liquid,0.4996,4,True,0.3258,,,,0.0,88.3938,73.0667,,,False,2026-12-10
-1901,44cb725a-72fc-4e0d-b966-f0b6d33f6b79,Ancient Gold Dragon,30.78,82.4977,Highly liquid,0.4999,4,True,0.0935,,,,0.0,87.0913,75.1478,,,False,2026-12-10
-1902,90aa8344-ffc7-4a1a-a02a-80eceb1babe5,The Fifteenth Doctor,29.78,82.4976,Highly liquid,0.4998,4,True,0.119,,,,0.0,87.1282,75.0885,,,False,2026-12-10
-1903,9acf2701-2ba1-46fa-ad4a-b130a58181d3,The Magic Mirror,4.395,82.4927,Highly liquid,0.4992,4,True,0.3875,,,,0.0,89.4405,71.3761,,,False,2026-12-10
-1904,38ff7aa1-e2cb-450d-a18f-45841f9f9337,Desecration Elemental,3.445,82.492,Highly liquid,0.4278,4,True,0.6633,,,,0.0,95.9924,60.8913,,,False,2026-12-10
-1905,18ed0c8a-db8f-4247-87c4-544b833f01bd,Master of Ceremonies,16.885,82.475,Highly liquid,0.4998,4,True,0.1894,,,,0.0,87.2943,74.7641,,,False,2026-12-10
-1906,2acf8e34-9215-4a72-a24f-09d3bdd0083a,Ripples of Undeath,8.805,82.4726,Highly liquid,0.4996,4,True,0.3043,,,,0.0,88.0774,73.5048,,,False,2026-12-10
-1907,07ae1fe5-5c3e-4d94-b809-8defd2ef44e3,Lifeforce,2.795,82.4725,Highly liquid,0.498,4,True,0.4451,,,,0.0,90.6718,69.3537,,,False,2026-12-10
-1908,d6861319-ae16-4e6c-af87-a264f667d694,Valakut Exploration,3.73,82.4718,Highly liquid,0.4992,4,True,0.4044,,,,0.0,89.7279,70.862,,,False,2026-12-10
-1909,a2310312-6e1e-4e34-a351-9aef499a810f,Raging River,1421.55,82.4715,Highly liquid,0.4,4,True,0.7452,,,,1.0,97.2791,58.7793,,,False,2026-12-10
-1910,cba4ab80-09e8-4868-a082-a9a3bade9571,Quest for Renewal,5.975,82.4636,Highly liquid,0.4994,4,True,0.361,,,,0.0,88.8974,72.1695,,,False,2026-12-10
-1911,3017ac79-37f1-4cc1-8efd-4add027618a2,Ezio Auditore da Firenze,24.825,82.4571,Highly liquid,0.4998,4,True,0.1673,,,,0.0,87.181,74.8988,,,False,2026-12-10
-1912,7b0d7e62-0287-454a-8702-b0bfa7b41245,Minas Tirith,7.295,82.4536,Highly liquid,0.4996,4,True,0.3307,,,,0.0,88.3938,72.9493,,,False,2026-12-10
-1913,c786a0aa-d86f-42c3-a7ea-5cb6ab72b5ec,Teleportation Circle,11.765,82.4493,Highly liquid,0.4997,4,True,0.2495,,,,0.0,87.6028,74.2037,,,False,2026-12-10
-1914,0fd1ddc3-65cc-489f-81b9-6c144843fc67,Life Matrix,18.955,82.4492,Highly liquid,0.4997,4,True,0.2224,,,,1.0,87.4288,74.4817,,,False,2026-12-10
-1915,080df9eb-c26b-494a-96b4-d7e47e501866,Onakke Oathkeeper,9.075,82.439,Highly liquid,0.4997,4,True,0.2933,,,,0.0,87.9298,73.6537,,,False,2026-12-10
-1916,ba26ff0a-e714-44f2-95cf-1a5a6088edf9,The Skullspore Nexus,10.975,82.4341,Highly liquid,0.4997,4,True,0.2654,,,,0.0,87.6951,74.0164,,,False,2026-12-10
-1917,7798a4d9-1c1d-48e6-b9a2-ecd6aec1efa7,Palantír of Orthanc,18.01,82.427,Highly liquid,0.4998,4,True,0.2058,,,,0.0,87.2943,74.6393,,,False,2026-12-10
-1918,6c134ef7-5c2f-4e4c-ae40-ef338fbf41e6,Spreading Plague,8.645,82.4251,Highly liquid,0.4995,4,True,0.3462,,,,0.0,88.5757,72.5841,,,False,2026-12-10
-1919,792e1072-00bf-4f63-b956-5f20cdf09f11,Goblin Recruiter,45.86,82.4245,Highly liquid,0.4999,4,True,0.1431,,,,0.0,87.0597,75.0082,,,False,2026-12-10
-1920,510a6ac5-f098-4145-ac07-771b1b6f7cdf,Riverpyre Verge,17.695,82.4235,Highly liquid,0.4998,4,True,0.2067,,,,0.0,87.2943,74.63,,,False,2026-12-10
-1921,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,24.7,82.4187,Highly liquid,0.4998,4,True,0.1702,,,,0.0,87.1282,74.8834,,,False,2026-12-10
-1922,99678cc9-59c8-4358-b847-8c38ffb4a050,Practiced Offense,1.505,82.4186,Highly liquid,0.498,4,True,0.4478,,,,0.0,90.6718,69.2134,,,False,2026-12-10
-1923,f9d3b046-0b95-4103-a630-4b3fb88bb60b,Delighted Halfling,24.24,82.417,Highly liquid,0.4998,4,True,0.1709,,,,0.0,87.1282,74.879,,,False,2026-12-10
-1924,ee35de1c-aef1-4bd4-85fd-fe77bc927790,"Marwyn, the Nurturer",6.805,82.4165,Highly liquid,0.4995,4,True,0.3475,,,,0.0,88.5757,72.5619,,,False,2026-12-10
-1925,c04dd88f-fb7f-43be-b586-7fc5642073dc,Avoid Fate,9.37,82.4154,Highly liquid,0.4942,4,True,0.4984,,,,0.0,91.9426,67.1718,,,False,2026-12-10
-1926,7c69f718-acc8-4851-8e5d-0cbaaa86192c,Undergrowth Stadium,5.36,82.4117,Highly liquid,0.4995,4,True,0.358,,,,0.0,88.7471,72.2752,,,False,2026-12-10
-1927,71fc2393-f55c-4b06-897c-fb7d4199b5f5,Teval's Judgment,9.88,82.4105,Highly liquid,0.4997,4,True,0.299,,,,0.0,87.9298,73.5796,,,False,2026-12-10
-1928,34a85d7f-d4ea-4a0f-aa4c-bf0b0f4987bf,Despotic Scepter,4.935,82.4102,Highly liquid,0.4992,4,True,0.4099,,,,0.0,89.7279,70.7019,,,False,2026-12-10
-1929,b3d99ea0-d61f-4394-8913-b4057c38ff3e,Stonehewer Giant,7.025,82.4096,Highly liquid,0.4995,4,True,0.3584,,,,0.0,88.7471,72.2696,,,False,2026-12-10
-1930,2396299a-c031-4020-b13e-1f9bf9d64511,"Thassa, Deep-Dwelling",20.65,82.3966,Highly liquid,0.4998,4,True,0.1997,,,,0.0,87.2152,74.6869,,,False,2026-12-10
-1931,27ad3e00-6ffb-48f7-8469-8868d066d1e2,Serra Ascendant,28.645,82.396,Highly liquid,0.4999,4,True,0.1616,,,,0.0,87.0597,74.934,,,False,2026-12-10
-1932,4ac94586-3ac7-4ade-af31-ad0d0e3ffc4a,Terrasymbiosis,9.07,82.3941,Highly liquid,0.4997,4,True,0.302,,,,0.0,87.9298,73.5369,,,False,2026-12-10
-1933,fbb0f73b-5e30-4632-99c1-e49582e41f8d,Cadaverous Bloom,18.605,82.3935,Highly liquid,0.4997,4,True,0.2493,,,,1.0,87.5105,74.2061,,,False,2026-12-10
-1934,33db6dc8-2c88-4a7f-8d4d-3bc9fb6544b2,"Zuko, Firebending Master",11.075,82.3929,Highly liquid,0.4996,4,True,0.3166,,,,0.0,88.0774,73.2978,,,False,2026-12-10
-1935,6c326439-5620-4ec6-a56a-fe9c3d5d2a46,Talisman of Conviction,14.425,82.3865,Highly liquid,0.4997,4,True,0.2872,,,,0.0,87.7927,73.7365,,,False,2026-12-10
-1936,2e4030eb-c74f-4f81-8d35-8f1d080b15cf,Crumbling Ashes,18.685,82.3837,Highly liquid,0.4998,4,True,0.2238,,,,0.0,87.3286,74.4718,,,False,2026-12-10
-1937,f44fb61a-9aa5-4178-b958-5115d62a7f50,Terravore,24.71,82.3822,Highly liquid,0.4998,4,True,0.1977,,,,0.0,87.181,74.7042,,,False,2026-12-10
-1938,24b8177f-5697-4465-9305-cb84307972ae,Repay in Kind,5.575,82.3817,Highly liquid,0.4993,4,True,0.3841,,,,0.0,89.1927,71.4842,,,False,2026-12-10
-1939,c912a43b-8994-434e-84c0-f4cf58abbd42,Mechanized Warfare,1.105,82.3803,Highly liquid,0.4978,4,True,0.4571,,,,0.0,90.8247,68.8692,,,False,2026-12-10
-1940,699b192c-f3f2-4ac5-9ca9-e35bcf08ad8a,Necromancy,18.69,82.3794,Highly liquid,0.4998,4,True,0.2098,,,,0.0,87.2416,74.5997,,,False,2026-12-10
-1941,0c26ab0d-80f6-4e5b-9d0e-af17c1519583,March of the Multitudes,1.44,82.3755,Highly liquid,0.4978,4,True,0.458,,,,0.0,90.8247,68.8569,,,False,2026-12-10
-1942,41820f91-27cf-41c0-bb5e-9adf6845a6a4,Phyrexian Obliterator,9.34,82.3746,Highly liquid,0.4997,4,True,0.3059,,,,0.0,87.9298,73.4863,,,False,2026-12-10
-1943,50d6fd91-23d3-4d32-804f-6233e4386904,Ouroboroid,38.115,82.3737,Highly liquid,0.3999,4,True,0.1788,0.4,10.0,,0.0,97.6403,74.829,61.2713,,False,2026-12-10
+1776,50d6fd91-23d3-4d32-804f-6233e4386904,Ouroboroid,38.115,82.7889,Highly liquid,0.3999,4,True,0.1788,0.4,10.0,,0.0,97.6403,74.829,63.0361,,False,2026-12-10
+1777,3912d21e-1ebc-4a81-9dc9-f404248d564a,Fire Elemental,4.74,82.7887,Highly liquid,0.4987,4,True,0.4013,,,,0.0,90.1788,70.9646,,,False,2026-12-10
+1778,1d34e78e-4fe9-44e1-88d3-a98fd64555a9,Dread Cacodemon,3.56,82.7886,Highly liquid,0.4464,4,True,0.5337,,,,0.0,93.4903,65.666,,,False,2026-12-10
+1779,34b36022-0d93-48cc-a2cc-90ca4d65dc31,"Ghired, Mirror of the Wilds",1.22,82.7879,Highly liquid,0.498,4,True,0.4244,,,,0.0,90.6718,70.1736,,,False,2026-12-10
+1780,fbb70f54-8c33-4de0-b05c-f0bff9ffa6ce,Song of the Worldsoul,4.72,82.7846,Highly liquid,0.4993,4,True,0.3487,,,,0.0,89.1927,72.5316,,,False,2026-12-10
+1781,e3b4314b-e7a2-449a-af5a-817c8260adf1,Dinosaurs on a Spaceship,8.605,82.7842,Highly liquid,0.4996,4,True,0.26,,,,0.0,88.2224,74.0832,,,False,2026-12-10
+1782,cd9031e4-9f6f-4dd8-908e-dcf7b79438e5,Great Unclean One,4.315,82.7805,Highly liquid,0.4992,4,True,0.3621,,,,0.0,89.4405,72.1244,,,False,2026-12-10
+1783,837182db-1bf3-4a2c-bd01-1af9d9873561,Unsummon,13.3,82.7801,Highly liquid,0.4996,4,True,0.2403,,,,0.0,88.0774,74.3044,,,False,2026-12-10
+1784,e921839f-9d91-41a9-bc89-016af3c757aa,Consult the Star Charts,6.55,82.7765,Highly liquid,0.4995,4,True,0.3196,,,,0.0,88.7471,73.2237,,,False,2026-12-10
+1785,f00e4df1-13fb-4514-8abb-92954068689a,Tiamat,18.6,82.7763,Highly liquid,0.4997,4,True,0.051,,,,0.0,87.5105,75.2016,,,False,2026-12-10
+1786,51b114cd-c174-4d74-a854-07c68b41fc9d,Tainted Remedy,5.3,82.7759,Highly liquid,0.4942,4,True,0.4766,,,,0.0,91.9426,68.1092,,,False,2026-12-10
+1787,20582c7b-edd3-4189-98ec-8fabd39034b0,Mandate of Abaddon,3.98,82.7752,Highly liquid,0.4992,4,True,0.3625,,,,0.0,89.4405,72.1108,,,False,2026-12-10
+1788,8785f42f-87b9-4a0a-89ce-ea423649ba9c,Chain Lightning,20.385,82.7749,Highly liquid,0.4997,4,True,0.0571,,,,0.0,87.5105,75.1979,,,False,2026-12-10
+1789,cf0936ea-2741-43a4-ad6a-a1258b54945b,Aura Thief,7.285,82.7694,Highly liquid,0.4994,4,True,0.33,,,,0.0,88.8974,72.9647,,,False,2026-12-10
+1790,23af0a0a-1d12-47c7-b191-2bd3f84eea93,The Tenth Doctor,4.935,82.7638,Highly liquid,0.4992,4,True,0.3635,,,,0.0,89.4405,72.0811,,,False,2026-12-10
+1791,8eb7c0a5-6190-40de-b473-2d1daa3bbe28,Dualcaster Mage,3.995,82.7593,Highly liquid,0.4992,4,True,0.3642,,,,0.0,89.4405,72.0694,,,False,2026-12-10
+1792,8de3eabe-9a8f-4865-beef-a4888c081d39,Training Grounds,9.435,82.7593,Highly liquid,0.4996,4,True,0.2653,,,,0.0,88.2224,74.0183,,,False,2026-12-10
+1793,aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,Drannith Magistrate,14.345,82.7568,Highly liquid,0.4997,4,True,0.1445,,,,0.0,87.6028,75.0032,,,False,2026-12-10
+1794,aaf825b0-af0f-47a0-8b00-85f0614cef5d,Glowrider,4.495,82.7556,Highly liquid,0.4493,4,True,0.5189,,,,0.0,93.0474,66.2888,,,False,2026-12-10
+1795,91edef61-2487-405c-a3ec-67a814dfeff2,Spiritual Sanctuary,15.74,82.7517,Highly liquid,0.4997,4,True,0.2241,,,,1.0,87.9298,74.4669,,,False,2026-12-10
+1796,b7d3e234-0954-4422-96c0-cda91101faa3,Freestrider Lookout,1.475,82.751,Highly liquid,0.4978,4,True,0.4328,,,,0.0,90.8247,69.8332,,,False,2026-12-10
+1797,c7d8beb6-472c-4758-9876-e8cbf98f4f72,Faerie Macabre,7.4,82.7457,Highly liquid,0.4995,4,True,0.31,,,,0.0,88.5757,73.4177,,,False,2026-12-10
+1798,fd50d76c-7654-47b9-a5b6-d075874e4357,Damping Sphere,1.98,82.7451,Highly liquid,0.4978,4,True,0.4333,,,,0.0,90.8247,69.8177,,,False,2026-12-10
+1799,b653db44-ddae-44e8-8fa6-6af3232cd586,Railway Brawler,9.43,82.7406,Highly liquid,0.4996,4,True,0.2496,,,,0.0,88.0774,74.2018,,,False,2026-12-10
+1800,36c800cb-b1ca-4432-ad3c-4d8b90337f4c,Phyrexian Processor,0.75,82.738,Highly liquid,0.4961,4,True,0.468,,,,0.0,91.6763,68.4367,,,False,2026-12-10
+1801,feb00c6d-ff43-49bc-84d5-57e2d4651258,Swampbenders,0.71,82.7304,Highly liquid,0.4186,4,True,0.6676,,,,0.0,96.4802,60.7307,,,False,2026-12-10
+1802,06ef46c6-00ba-40e6-b866-d0095ab83749,Wave Goodbye,3.15,82.7304,Highly liquid,0.4991,4,True,0.397,,,,0.0,89.9863,71.1209,,,False,2026-12-10
+1803,65c0ab05-e740-4380-b39c-8bae9662f885,Impervious Greatwurm,4.36,82.7263,Highly liquid,0.4992,4,True,0.3679,,,,0.0,89.4405,71.9835,,,False,2026-12-10
+1804,2b8144a0-08d2-4c28-9fd7-5d90f90105e4,Bleachbone Verge,10.295,82.7204,Highly liquid,0.4997,4,True,0.2325,,,,0.0,87.9298,74.3853,,,False,2026-12-10
+1805,8b67d192-9a05-4a47-82ae-5fc4b7834d88,Berserk,11.985,82.7189,Highly liquid,0.4997,4,True,0.2328,,,,0.0,87.9298,74.3816,,,False,2026-12-10
+1806,da72a4bc-ce6f-4b72-bc66-2ee33cfa87df,"Jetmir, Nexus of Revels",10.545,82.7178,Highly liquid,0.4997,4,True,0.233,,,,0.0,87.9298,74.3785,,,False,2026-12-10
+1807,7dec219b-96d1-4d4c-b3ac-15eda9d2ccc6,"Okaun, Eye of Chaos",3.84,82.7168,Highly liquid,0.4993,4,True,0.3543,,,,0.0,89.1927,72.3555,,,False,2026-12-10
+1808,2172b724-9004-488e-88d3-a5fc48c50e41,Demonic Torment,6.005,82.7147,Highly liquid,0.4993,4,True,0.3547,,,,0.0,89.1927,72.3499,,,False,2026-12-10
+1809,ee579a32-a048-4335-b966-231ba731cdea,Phyrexian Arena,7.185,82.7122,Highly liquid,0.4996,4,True,0.2958,,,,0.0,88.3938,73.6216,,,False,2026-12-10
+1810,61586052-7d69-489c-84c4-0359228d131b,"Gogo, Master of Mimicry",7.75,82.7093,Highly liquid,0.4996,4,True,0.2966,,,,0.0,88.3938,73.6142,,,False,2026-12-10
+1811,ceef2d5a-77ea-4e56-9806-fd1a2d5be400,Archon of Emeria,1.825,82.6991,Highly liquid,0.4432,4,True,0.5629,,,,0.0,94.0519,64.5346,,,False,2026-12-10
+1812,9f148f1f-53c5-477d-ba91-a2415db65adf,Evershrike,0.84,82.6976,Highly liquid,0.4966,4,True,0.46,,,,0.0,91.3889,68.7914,,,False,2026-12-10
+1813,34ef174e-1b3d-43d5-9f72-3d35befbdd7f,"Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",3.355,82.6971,Highly liquid,0.4991,4,True,0.3989,,,,0.0,89.9863,71.0344,,,False,2026-12-10
+1814,edd8d1e8-be43-4c38-bb3a-83081fbaf0b5,Thoughtseize,7.62,82.6967,Highly liquid,0.4996,4,True,0.2989,,,,0.0,88.3938,73.5814,,,False,2026-12-10
+1815,b1305916-53cc-4021-897e-bbefc65dce78,Springleaf Parade,9.035,82.696,Highly liquid,0.4996,4,True,0.2596,,,,0.0,88.0774,74.0856,,,False,2026-12-10
+1816,6385fd0d-256d-4400-9319-afa8170024db,Culling the Weak,10.59,82.6914,Highly liquid,0.4997,4,True,0.2397,,,,0.0,87.9298,74.3099,,,False,2026-12-10
+1817,585eb5bc-5a3d-44d8-b593-1ff0d67f96a7,"Lightning, Army of One",21.86,82.6864,Highly liquid,0.4462,4,True,0.2014,0.5,6.0,,0.0,93.601,74.6739,70.8729,,False,2026-12-10
+1818,7695ef41-fa58-4890-b3fe-de5751831d8e,Mirror of Galadriel,9.93,82.6855,Highly liquid,0.4996,4,True,0.2624,,,,0.0,88.0774,74.0585,,,False,2026-12-10
+1819,877c34ca-6eff-42ce-b4d7-8a2071d0290a,Blood Oath,1.55,82.6847,Highly liquid,0.4972,4,True,0.4505,,,,0.0,91.178,69.0954,,,False,2026-12-10
+1820,0f8b97fe-3e5e-47c2-9a9d-7f77482aa159,"Azami, Lady of Scrolls",16.105,82.6769,Highly liquid,0.4997,4,True,0.2216,,,,0.0,87.7927,74.4916,,,False,2026-12-10
+1821,be2a4595-4378-4af8-8368-e3b2bb3cb5bb,Alliance of Arms,10.7,82.6747,Highly liquid,0.4996,4,True,0.2827,,,,0.0,88.2224,73.7983,,,False,2026-12-10
+1822,4013b4c2-c9ed-4d14-90f0-97214ec1fded,Contamination,15.44,82.6734,Highly liquid,0.4997,4,True,0.2059,,,,0.0,87.6951,74.6387,,,False,2026-12-10
+1823,edb8a6d6-9e25-4048-a842-e854eece42c2,Hibernation Sliver,1.175,82.6726,Highly liquid,0.4975,4,True,0.445,,,,0.0,90.9961,69.3549,,,False,2026-12-10
+1824,49471b65-be9d-4ded-b2e5-dfc81b306b54,"Brimaz, King of Oreskos",7.39,82.672,Highly liquid,0.4996,4,True,0.3037,,,,0.0,88.3938,73.5172,,,False,2026-12-10
+1825,c91b0dd5-4c63-49a5-95bf-c342b6ff2076,Vraska Joins Up,1.935,82.6702,Highly liquid,0.4982,4,True,0.4259,,,,0.0,90.5347,70.0871,,,False,2026-12-10
+1826,40eb9904-dea3-47cf-963a-04821f98ba64,The Black Gate,10.765,82.67,Highly liquid,0.4997,4,True,0.2237,,,,0.0,87.7927,74.4737,,,False,2026-12-10
+1827,07c82cde-f00d-4454-9df4-9286e344c9bb,"Muxus, Goblin Grandee",9.95,82.6626,Highly liquid,0.4996,4,True,0.2847,,,,0.0,88.2224,73.7668,,,False,2026-12-10
+1828,48b9c510-03ed-41cb-8c17-16110d447490,Ramirez DePietro,3.685,82.6614,Highly liquid,0.4991,4,True,0.4025,,,,0.0,89.9863,70.9417,,,False,2026-12-10
+1829,26a623a1-60c9-47e3-af96-616e29551865,"Mishra, Claimed by Gix",7.42,82.6561,Highly liquid,0.4995,4,True,0.3212,,,,0.0,88.5757,73.1847,,,False,2026-12-10
+1830,b3122a15-c7ab-40f1-9632-f5fbc4484c59,Karplusan Minotaur,5.075,82.6526,Highly liquid,0.4494,4,True,0.5196,,,,0.0,92.8892,66.274,,,False,2026-12-10
+1831,3e229329-65e4-4240-959a-b97b26908c0e,From the Ashes,1.905,82.6498,Highly liquid,0.498,4,True,0.4334,,,,0.0,90.6718,69.8146,,,False,2026-12-10
+1832,d12d4b54-a13a-46ba-b176-3aaa453ce3e2,Tajuru Preserver,3.615,82.6462,Highly liquid,0.4992,4,True,0.3906,,,,0.0,89.7279,71.3155,,,False,2026-12-10
+1833,95aae5ba-7634-4cad-a0be-496c3398fa3c,Permission Denied,13.465,82.6451,Highly liquid,0.4997,4,True,0.214,,,,0.0,87.6951,74.5651,,,False,2026-12-10
+1834,7c06a368-3306-48e0-825e-a8fdc81fa343,Biophagus,13.69,82.6416,Highly liquid,0.4997,4,True,0.1977,,,,0.0,87.6028,74.7036,,,False,2026-12-10
+1835,39213de3-6a4a-4879-a7f9-70f45013765e,Everybody Lives!,20.045,82.6414,Highly liquid,0.4997,4,True,0.1511,,,,0.0,87.4288,74.9816,,,False,2026-12-10
+1836,d3df7128-31dd-4d71-90be-87e2e9ff51b4,Dust Bowl,3.175,82.6397,Highly liquid,0.4987,4,True,0.4128,,,,0.0,90.1788,70.5771,,,False,2026-12-10
+1837,17c2a962-994a-49f1-8c4e-ebcc43c3c92a,Wrathful Red Dragon,15.345,82.6395,Highly liquid,0.4997,4,True,0.152,,,,0.0,87.4288,74.9767,,,False,2026-12-10
+1838,da350f46-6d6e-4257-8f4f-77769c442d0c,Spiritual Focus,7.72,82.6333,Highly liquid,0.4942,4,True,0.4848,,,,0.0,91.9426,67.7384,,,False,2026-12-10
+1839,6f98c1eb-0f52-4d21-a266-e8d52f98c1b3,Molten Psyche,4.005,82.6327,Highly liquid,0.4464,4,True,0.5448,,,,0.0,93.4903,65.2606,,,False,2026-12-10
+1840,273f5483-b67e-4dd6-bba8-c0a047fa34d7,Crackle with Power,8.11,82.6319,Highly liquid,0.4996,4,True,0.2905,,,,0.0,88.2224,73.6871,,,False,2026-12-10
+1841,dcc29e59-341c-4175-aa54-f535e2c3e355,Sokka's Charge,7.125,82.6283,Highly liquid,0.4996,4,True,0.3109,,,,0.0,88.3938,73.4035,,,False,2026-12-10
+1842,a1ab033f-9605-4ca2-a98b-c0b2e1599609,Bronze Tablet,9.31,82.6264,Highly liquid,0.4994,4,True,0.3458,,,,0.0,88.8974,72.5928,,,False,2026-12-10
+1843,844c1024-db80-4287-9770-3b10e53d0fc8,Glorious Sunrise,4.74,82.6251,Highly liquid,0.4992,4,True,0.3924,,,,0.0,89.7279,71.2605,,,False,2026-12-10
+1844,868e6e68-4367-4073-a864-235d5961ae56,Darkbore Pathway // Slitherbore Pathway,6.48,82.6216,Highly liquid,0.4995,4,True,0.3247,,,,0.0,88.5757,73.0951,,,False,2026-12-10
+1845,bc842838-1993-4480-b8fe-f9d9f2dee7a4,Alrund's Epiphany,3.44,82.6198,Highly liquid,0.4992,4,True,0.3929,,,,0.0,89.7279,71.2469,,,False,2026-12-10
+1846,f6747295-d21d-40d7-bc70-baa4a37ae668,Gimli of the Glittering Caves,11.575,82.6184,Highly liquid,0.4997,4,True,0.2365,,,,0.0,87.7927,74.3396,,,False,2026-12-10
+1847,f1c2dbe2-fbe0-4058-bdf1-91d1b1832786,Dauthi Voidwalker,10.745,82.6158,Highly liquid,0.4997,4,True,0.2372,,,,0.0,87.7927,74.3328,,,False,2026-12-10
+1848,06eb8b90-aad8-41c1-bbc5-85ded2fe76bc,Mystic Decree,1.11,82.6118,Highly liquid,0.4961,4,True,0.4767,,,,1.0,91.6763,68.1086,,,False,2026-12-10
+1849,fda61506-ed79-47fd-badd-639185297913,Smokestack,11.235,82.6035,Highly liquid,0.4996,4,True,0.2795,,,,0.0,88.0774,73.8453,,,False,2026-12-10
+1850,fa716557-8e75-4617-8310-ab23a9ca1af1,"Slicer, Hired Muscle // Slicer, High-Speed Antagonist",6.395,82.6031,Highly liquid,0.4995,4,True,0.3267,,,,0.0,88.5757,73.0469,,,False,2026-12-10
+1851,7c777a41-e40a-4b40-96bf-8ddd5c12924c,Dictate of Erebos,16.375,82.6029,Highly liquid,0.4998,4,True,0.1533,,,,0.0,87.3708,74.9742,,,False,2026-12-10
+1852,fc467fe5-85ab-4c95-8d21-49096778b107,Apex Altisaur,9.85,82.6008,Highly liquid,0.4997,4,True,0.261,,,,0.0,87.9298,74.0745,,,False,2026-12-10
+1853,503094aa-6f8f-42c1-ad5a-9305934e5f0c,"Myrel, Shield of Argive",17.22,82.5995,Highly liquid,0.4998,4,True,0.136,,,,0.0,87.3286,75.0329,,,False,2026-12-10
+1854,6789a170-f2c5-4fc0-8a45-2b2361e67410,Chord of Calling,23.61,82.5987,Highly liquid,0.4998,4,True,0.0814,,,,0.0,87.2416,75.1701,,,False,2026-12-10
+1855,e7c67480-1816-4071-9eab-a1d1b535a344,"Comet, Stellar Pup",3.445,82.5939,Highly liquid,0.4992,4,True,0.3951,,,,0.0,89.7279,71.1796,,,False,2026-12-10
+1856,f4350c4e-7e53-4401-b889-14bed27bee9c,Grafted Exoskeleton,7.385,82.5903,Highly liquid,0.4994,4,True,0.3493,,,,0.0,88.8974,72.4988,,,False,2026-12-10
+1857,591ce7dc-8407-43ed-acfc-e3d8fd547125,Nomad Mythmaker,3.785,82.5878,Highly liquid,0.4993,4,True,0.3662,,,,0.0,89.1927,72.02,,,False,2026-12-10
+1858,b86ba0aa-89f3-4924-b3c4-f7ca44468e9b,Mai and Zuko,5.295,82.5864,Highly liquid,0.4993,4,True,0.3663,,,,0.0,89.1927,72.0163,,,False,2026-12-10
+1859,499dceab-1890-49c8-b35d-b059a1dc950f,Stuffy Doll,4.73,82.5859,Highly liquid,0.4993,4,True,0.3664,,,,0.0,89.1927,72.015,,,False,2026-12-10
+1860,301af2b2-e2f7-4220-a3f5-7702fb62664a,"Bumi, Eclectic Earthbender",8.025,82.5839,Highly liquid,0.4996,4,True,0.3002,,,,0.0,88.2224,73.5623,,,False,2026-12-10
+1861,ec77d23b-0165-450d-9aae-73b755163753,Rat Colony,4.85,82.5828,Highly liquid,0.4994,4,True,0.3585,,,,0.0,89.0371,72.256,,,False,2026-12-10
+1862,fc7b46af-6c07-455a-99c7-f1bccaa2a5f4,Kederekt Parasite,8.215,82.5794,Highly liquid,0.4996,4,True,0.301,,,,0.0,88.2224,73.5505,,,False,2026-12-10
+1863,a74e41b4-6284-453c-a586-d575735dca65,Emergent Woodwurm,3.27,82.5771,Highly liquid,0.4992,4,True,0.3962,,,,0.0,89.7279,71.1357,,,False,2026-12-10
+1864,68b41a04-8cb0-4edf-b488-a219494453ae,"Varragoth, Bloodsky Sire",3.565,82.5764,Highly liquid,0.4992,4,True,0.3962,,,,0.0,89.7279,71.1339,,,False,2026-12-10
+1865,48534bbf-06b6-46a0-8a86-b14f38caee58,"Sin, Unending Cataclysm",0.995,82.5744,Highly liquid,0.4975,4,True,0.4503,,,,0.0,90.9961,69.0997,,,False,2026-12-10
+1866,384c61f2-17ed-4c7a-8722-e0a05e9dcaf9,Psychotrope Thallid,4.68,82.5741,Highly liquid,0.4942,4,True,0.4876,,,,0.0,91.9426,67.5846,,,False,2026-12-10
+1867,72aef1d8-11df-4bc2-af83-907b05df73a8,Grim Haruspex,10.36,82.5663,Highly liquid,0.4995,4,True,0.3307,,,,0.0,88.5757,72.9512,,,False,2026-12-10
+1868,17e905ca-c0bd-473d-95a7-e180ba5fea43,Mirror Entity,1.88,82.5661,Highly liquid,0.4978,4,True,0.4452,,,,0.0,90.8247,69.3524,,,False,2026-12-10
+1869,44f3241f-af82-4f2e-b15d-7f279bf6e816,Umbral Mantle,9.375,82.5654,Highly liquid,0.4996,4,True,0.3039,,,,0.0,88.2224,73.5141,,,False,2026-12-10
+1870,70dbe8a9-505d-41c2-9b5b-a991d13ab459,Child of Alara,1.54,82.5625,Highly liquid,0.4975,4,True,0.4515,,,,0.0,90.9961,69.0688,,,False,2026-12-10
+1871,3d6314b5-3ace-4793-9549-7b17db2a735d,Sunastian Falconer,2.34,82.5616,Highly liquid,0.4975,4,True,0.4516,,,,0.0,90.9961,69.0663,,,False,2026-12-10
+1872,bc0daba2-c51c-44b0-a4a3-806f2acd9aa6,Displaced Dinosaurs,14.045,82.5614,Highly liquid,0.4996,4,True,0.2873,,,,0.0,88.0774,73.7359,,,False,2026-12-10
+1873,a731e87b-8d99-4b64-8ee3-8e540d652366,Malakir Rebirth // Malakir Mire,12.415,82.5565,Highly liquid,0.4997,4,True,0.2224,,,,0.0,87.6028,74.4823,,,False,2026-12-10
+1874,e4fe33e7-b952-4152-8c83-81d948756d2f,Sliver Hivelord,14.905,82.5553,Highly liquid,0.4997,4,True,0.207,,,,0.0,87.5105,74.6269,,,False,2026-12-10
+1875,9640225a-8f31-495f-b9de-53ed348ff24b,Arbor Adherent,3.235,82.5521,Highly liquid,0.4992,4,True,0.3977,,,,0.0,89.7279,71.0708,,,False,2026-12-10
+1876,3d92e5ce-9d30-4203-9f84-6c36117440cf,Spellweaver Volute,0.86,82.5478,Highly liquid,0.4966,4,True,0.4682,,,,0.0,91.3889,68.4021,,,False,2026-12-10
+1877,52232aad-e4ca-4551-8c8d-c69a3b6b49c7,The Immortal Sun,13.83,82.5472,Highly liquid,0.4997,4,True,0.2091,,1.0,,0.0,87.5105,74.6059,,,False,2026-12-10
+1878,6299d18e-a6a7-414c-85c0-d57a8e7d2627,Passionate Archaeologist,15.375,82.5418,Highly liquid,0.4998,4,True,0.1814,,,,0.0,87.3708,74.8154,,,False,2026-12-10
+1879,c56ea5ce-c8de-46c2-a8dd-bdd41467a28c,Enchanted Evening,5.425,82.5393,Highly liquid,0.4927,4,True,0.5036,,,,0.0,92.3038,66.916,,,False,2026-12-10
+1880,6d87415b-0618-48e1-9510-320c4611ecda,Withering Boon,9.19,82.5376,Highly liquid,0.4996,4,True,0.3082,,,,0.0,88.2224,73.4418,,,False,2026-12-10
+1881,27596982-f4ab-488f-a974-5b0404438504,Two-Headed Hellkite,7.075,82.5363,Highly liquid,0.4994,4,True,0.3541,,,,0.0,88.8974,72.3586,,,False,2026-12-10
+1882,8c45bf9d-a017-43bf-9e32-67810a8a217b,Talon Gates of Madara,28.145,82.5355,Highly liquid,0.4998,4,True,0.1132,,,,0.0,87.181,75.1027,,,False,2026-12-10
+1883,b019cc20-d32d-4cdf-80cc-eafb3f78db88,Conch Horn,3.12,82.5322,Highly liquid,0.4987,4,True,0.4207,,,,1.0,90.1788,70.2978,,,False,2026-12-10
+1884,958d71ff-c9f7-46f0-96ca-79e7f4d65a16,"Elesh Norn, Grand Cenobite",24.62,82.5315,Highly liquid,0.4998,4,True,0.1179,,,,0.0,87.181,75.0922,,,False,2026-12-10
+1885,c8de43a3-ebd3-4000-b343-a6ffed11d34d,Ignoble Hierarch,1.54,82.5286,Highly liquid,0.4982,4,True,0.4352,,,,0.0,90.5347,69.7188,,,False,2026-12-10
+1886,8ae98ef8-8f52-4877-a08c-1fae5514184e,Decanter of Endless Water,3.77,82.5267,Highly liquid,0.4992,4,True,0.3999,,,,0.0,89.7279,71.0047,,,False,2026-12-10
+1887,1cfc7b12-a595-492d-81ee-bd100ba7de6a,"Erebos, God of the Dead",11.145,82.5243,Highly liquid,0.4997,4,True,0.2774,,,,0.0,87.9298,73.8756,,,False,2026-12-10
+1888,0edf0988-9ed8-4fe6-aa47-4921870f05a8,Forethought Amulet,14.02,82.5235,Highly liquid,0.4996,4,True,0.3108,,,,1.0,88.2224,73.4053,,,False,2026-12-10
+1889,f3e213a4-ba5a-468a-93b3-c0a34e1bd725,Pact of Negation,16.875,82.5232,Highly liquid,0.4998,4,True,0.178,,,,0.0,87.3286,74.8346,,,False,2026-12-10
+1890,38a55562-1e2d-4240-9454-219a4a25d38d,Lord Windgrace,15.21,82.5213,Highly liquid,0.4997,4,True,0.2165,,,,0.0,87.5105,74.5386,,,False,2026-12-10
+1891,377179d5-ac83-4d34-b5b1-f3d8caa60f79,Subtlety,12.87,82.5182,Highly liquid,0.4997,4,True,0.2326,,,,0.0,87.6028,74.3829,,,False,2026-12-10
+1892,0222414f-98b5-458a-a0fd-831a66cd8b07,Tainted Isle,1.735,82.5177,Highly liquid,0.4986,4,True,0.4264,,,,0.0,90.3027,70.0618,,,False,2026-12-10
+1893,129476ae-9dab-4e04-8e8e-f249afd56ff9,"Maha, Its Feathers Night",28.875,82.5173,Highly liquid,0.4998,4,True,0.0971,,,,0.0,87.1282,75.1398,,,False,2026-12-10
+1894,37688720-03de-4eca-a82d-a0afe8d58adc,Baleful Strix,8.245,82.514,Highly liquid,0.4996,4,True,0.3242,,,,0.0,88.3938,73.1063,,,False,2026-12-10
+1895,b2fe6d17-d045-45c6-9ca2-21e73d2e38d2,Edward Kenway,7.74,82.5133,Highly liquid,0.4996,4,True,0.3124,,,,0.0,88.2224,73.3787,,,False,2026-12-10
+1896,62511d43-8eaf-405a-9c81-7bd593d3a01e,"Ygra, Eater of All",11.525,82.5119,Highly liquid,0.4997,4,True,0.262,,,,0.0,87.7927,74.0628,,,False,2026-12-10
+1897,f7e7b78c-c769-4720-8585-1874773eb342,Ziatora's Proving Ground,9.42,82.5081,Highly liquid,0.4997,4,True,0.2803,,,,0.0,87.9298,73.8335,,,False,2026-12-10
+1898,8b370db5-dfb9-4ea0-9017-bae3e767b041,Kjeldoran Outpost,8.64,82.5078,Highly liquid,0.4996,4,True,0.325,,,,1.0,88.3938,73.0902,,,False,2026-12-10
+1899,e69e8de4-b521-4888-8074-17f1efe2f345,Monument to Endurance,16.545,82.5002,Highly liquid,0.4998,4,True,0.1973,,,,0.0,87.3708,74.7073,,,False,2026-12-10
+1900,c640654c-487e-4a2c-aced-126ed835b78f,Unlicensed Hearse,0.775,82.4996,Highly liquid,0.4961,4,True,0.4833,,,,0.0,91.6763,67.8169,,,False,2026-12-10
+1901,7c9c3060-ca9d-4868-84c6-2a95b0fa8885,Mirror Gallery,9.375,82.4988,Highly liquid,0.4996,4,True,0.3258,,,,0.0,88.3938,73.0667,,,False,2026-12-10
+1902,44cb725a-72fc-4e0d-b966-f0b6d33f6b79,Ancient Gold Dragon,30.78,82.4977,Highly liquid,0.4999,4,True,0.0935,,,,0.0,87.0913,75.1478,,,False,2026-12-10
+1903,90aa8344-ffc7-4a1a-a02a-80eceb1babe5,The Fifteenth Doctor,29.78,82.4976,Highly liquid,0.4998,4,True,0.119,,,,0.0,87.1282,75.0885,,,False,2026-12-10
+1904,9acf2701-2ba1-46fa-ad4a-b130a58181d3,The Magic Mirror,4.395,82.4927,Highly liquid,0.4992,4,True,0.3875,,,,0.0,89.4405,71.3761,,,False,2026-12-10
+1905,38ff7aa1-e2cb-450d-a18f-45841f9f9337,Desecration Elemental,3.445,82.492,Highly liquid,0.4278,4,True,0.6633,,,,0.0,95.9924,60.8913,,,False,2026-12-10
+1906,18ed0c8a-db8f-4247-87c4-544b833f01bd,Master of Ceremonies,16.885,82.475,Highly liquid,0.4998,4,True,0.1894,,,,0.0,87.2943,74.7641,,,False,2026-12-10
+1907,2acf8e34-9215-4a72-a24f-09d3bdd0083a,Ripples of Undeath,8.805,82.4726,Highly liquid,0.4996,4,True,0.3043,,,,0.0,88.0774,73.5048,,,False,2026-12-10
+1908,07ae1fe5-5c3e-4d94-b809-8defd2ef44e3,Lifeforce,2.795,82.4725,Highly liquid,0.498,4,True,0.4451,,,,0.0,90.6718,69.3537,,,False,2026-12-10
+1909,d6861319-ae16-4e6c-af87-a264f667d694,Valakut Exploration,3.73,82.4718,Highly liquid,0.4992,4,True,0.4044,,,,0.0,89.7279,70.862,,,False,2026-12-10
+1910,a2310312-6e1e-4e34-a351-9aef499a810f,Raging River,1421.55,82.4715,Highly liquid,0.4,4,True,0.7452,,,,1.0,97.2791,58.7793,,,False,2026-12-10
+1911,cba4ab80-09e8-4868-a082-a9a3bade9571,Quest for Renewal,5.975,82.4636,Highly liquid,0.4994,4,True,0.361,,,,0.0,88.8974,72.1695,,,False,2026-12-10
+1912,3017ac79-37f1-4cc1-8efd-4add027618a2,Ezio Auditore da Firenze,24.825,82.4571,Highly liquid,0.4998,4,True,0.1673,,,,0.0,87.181,74.8988,,,False,2026-12-10
+1913,7b0d7e62-0287-454a-8702-b0bfa7b41245,Minas Tirith,7.295,82.4536,Highly liquid,0.4996,4,True,0.3307,,,,0.0,88.3938,72.9493,,,False,2026-12-10
+1914,c786a0aa-d86f-42c3-a7ea-5cb6ab72b5ec,Teleportation Circle,11.765,82.4493,Highly liquid,0.4997,4,True,0.2495,,,,0.0,87.6028,74.2037,,,False,2026-12-10
+1915,0fd1ddc3-65cc-489f-81b9-6c144843fc67,Life Matrix,18.955,82.4492,Highly liquid,0.4997,4,True,0.2224,,,,1.0,87.4288,74.4817,,,False,2026-12-10
+1916,080df9eb-c26b-494a-96b4-d7e47e501866,Onakke Oathkeeper,9.075,82.439,Highly liquid,0.4997,4,True,0.2933,,,,0.0,87.9298,73.6537,,,False,2026-12-10
+1917,ba26ff0a-e714-44f2-95cf-1a5a6088edf9,The Skullspore Nexus,10.975,82.4341,Highly liquid,0.4997,4,True,0.2654,,,,0.0,87.6951,74.0164,,,False,2026-12-10
+1918,7798a4d9-1c1d-48e6-b9a2-ecd6aec1efa7,Palantír of Orthanc,18.01,82.427,Highly liquid,0.4998,4,True,0.2058,,,,0.0,87.2943,74.6393,,,False,2026-12-10
+1919,6c134ef7-5c2f-4e4c-ae40-ef338fbf41e6,Spreading Plague,8.645,82.4251,Highly liquid,0.4995,4,True,0.3462,,,,0.0,88.5757,72.5841,,,False,2026-12-10
+1920,792e1072-00bf-4f63-b956-5f20cdf09f11,Goblin Recruiter,45.86,82.4245,Highly liquid,0.4999,4,True,0.1431,,,,0.0,87.0597,75.0082,,,False,2026-12-10
+1921,510a6ac5-f098-4145-ac07-771b1b6f7cdf,Riverpyre Verge,17.695,82.4235,Highly liquid,0.4998,4,True,0.2067,,,,0.0,87.2943,74.63,,,False,2026-12-10
+1922,a54f0869-94c8-42af-9080-166efb9486a4,Gamble,24.7,82.4187,Highly liquid,0.4998,4,True,0.1702,,,,0.0,87.1282,74.8834,,,False,2026-12-10
+1923,99678cc9-59c8-4358-b847-8c38ffb4a050,Practiced Offense,1.505,82.4186,Highly liquid,0.498,4,True,0.4478,,,,0.0,90.6718,69.2134,,,False,2026-12-10
+1924,f9d3b046-0b95-4103-a630-4b3fb88bb60b,Delighted Halfling,24.24,82.417,Highly liquid,0.4998,4,True,0.1709,,,,0.0,87.1282,74.879,,,False,2026-12-10
+1925,ee35de1c-aef1-4bd4-85fd-fe77bc927790,"Marwyn, the Nurturer",6.805,82.4165,Highly liquid,0.4995,4,True,0.3475,,,,0.0,88.5757,72.5619,,,False,2026-12-10
+1926,c04dd88f-fb7f-43be-b586-7fc5642073dc,Avoid Fate,9.37,82.4154,Highly liquid,0.4942,4,True,0.4984,,,,0.0,91.9426,67.1718,,,False,2026-12-10
+1927,7c69f718-acc8-4851-8e5d-0cbaaa86192c,Undergrowth Stadium,5.36,82.4117,Highly liquid,0.4995,4,True,0.358,,,,0.0,88.7471,72.2752,,,False,2026-12-10
+1928,71fc2393-f55c-4b06-897c-fb7d4199b5f5,Teval's Judgment,9.88,82.4105,Highly liquid,0.4997,4,True,0.299,,,,0.0,87.9298,73.5796,,,False,2026-12-10
+1929,34a85d7f-d4ea-4a0f-aa4c-bf0b0f4987bf,Despotic Scepter,4.935,82.4102,Highly liquid,0.4992,4,True,0.4099,,,,0.0,89.7279,70.7019,,,False,2026-12-10
+1930,b3d99ea0-d61f-4394-8913-b4057c38ff3e,Stonehewer Giant,7.025,82.4096,Highly liquid,0.4995,4,True,0.3584,,,,0.0,88.7471,72.2696,,,False,2026-12-10
+1931,2396299a-c031-4020-b13e-1f9bf9d64511,"Thassa, Deep-Dwelling",20.65,82.3966,Highly liquid,0.4998,4,True,0.1997,,,,0.0,87.2152,74.6869,,,False,2026-12-10
+1932,27ad3e00-6ffb-48f7-8469-8868d066d1e2,Serra Ascendant,28.645,82.396,Highly liquid,0.4999,4,True,0.1616,,,,0.0,87.0597,74.934,,,False,2026-12-10
+1933,4ac94586-3ac7-4ade-af31-ad0d0e3ffc4a,Terrasymbiosis,9.07,82.3941,Highly liquid,0.4997,4,True,0.302,,,,0.0,87.9298,73.5369,,,False,2026-12-10
+1934,fbb0f73b-5e30-4632-99c1-e49582e41f8d,Cadaverous Bloom,18.605,82.3935,Highly liquid,0.4997,4,True,0.2493,,,,1.0,87.5105,74.2061,,,False,2026-12-10
+1935,33db6dc8-2c88-4a7f-8d4d-3bc9fb6544b2,"Zuko, Firebending Master",11.075,82.3929,Highly liquid,0.4996,4,True,0.3166,,,,0.0,88.0774,73.2978,,,False,2026-12-10
+1936,6c326439-5620-4ec6-a56a-fe9c3d5d2a46,Talisman of Conviction,14.425,82.3865,Highly liquid,0.4997,4,True,0.2872,,,,0.0,87.7927,73.7365,,,False,2026-12-10
+1937,2e4030eb-c74f-4f81-8d35-8f1d080b15cf,Crumbling Ashes,18.685,82.3837,Highly liquid,0.4998,4,True,0.2238,,,,0.0,87.3286,74.4718,,,False,2026-12-10
+1938,f44fb61a-9aa5-4178-b958-5115d62a7f50,Terravore,24.71,82.3822,Highly liquid,0.4998,4,True,0.1977,,,,0.0,87.181,74.7042,,,False,2026-12-10
+1939,24b8177f-5697-4465-9305-cb84307972ae,Repay in Kind,5.575,82.3817,Highly liquid,0.4993,4,True,0.3841,,,,0.0,89.1927,71.4842,,,False,2026-12-10
+1940,c912a43b-8994-434e-84c0-f4cf58abbd42,Mechanized Warfare,1.105,82.3803,Highly liquid,0.4978,4,True,0.4571,,,,0.0,90.8247,68.8692,,,False,2026-12-10
+1941,699b192c-f3f2-4ac5-9ca9-e35bcf08ad8a,Necromancy,18.69,82.3794,Highly liquid,0.4998,4,True,0.2098,,,,0.0,87.2416,74.5997,,,False,2026-12-10
+1942,0c26ab0d-80f6-4e5b-9d0e-af17c1519583,March of the Multitudes,1.44,82.3755,Highly liquid,0.4978,4,True,0.458,,,,0.0,90.8247,68.8569,,,False,2026-12-10
+1943,41820f91-27cf-41c0-bb5e-9adf6845a6a4,Phyrexian Obliterator,9.34,82.3746,Highly liquid,0.4997,4,True,0.3059,,,,0.0,87.9298,73.4863,,,False,2026-12-10
 1944,2962fe4c-bf48-454b-8a6b-0f8253352ae8,Spelunking,3.75,82.3694,Highly liquid,0.4993,4,True,0.3858,,,,0.0,89.1927,71.4521,,,False,2026-12-10
 1945,6874be51-623d-4eaf-a67a-2fcbb9a8ceca,Tempt with Bunnies,8.805,82.3659,Highly liquid,0.4996,4,True,0.3194,,,,0.0,88.0774,73.2274,,,False,2026-12-10
 1946,bce7e45d-b2c5-43aa-91a6-3a3c24f30850,"Bruna, the Fading Light",4.055,82.3598,Highly liquid,0.4992,4,True,0.3992,,,,0.0,89.4405,71.0307,,,False,2026-12-10
@@ -3433,7 +3433,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 3432,bfd5b48a-698e-4ade-afb0-954ba288f9a7,Future Flight,0.695,76.6048,Highly liquid,0.5949,4,True,0.4539,,,,0.0,81.3647,68.9891,,,False,2026-12-10
 3433,38a3c87f-006e-4fc2-8c67-77b5bbb0471f,Helm of Kaldra,3.025,76.5983,Highly liquid,0.5811,4,True,0.5038,,,,0.0,82.6513,66.9135,,,False,2026-12-10
 3434,3f8f72d8-5c3a-4f31-8741-3c1a55d9b739,Oath of Eorl,1.095,76.5969,Highly liquid,0.5978,4,True,0.3302,,,,0.0,78.8705,72.9592,,,False,2026-12-10
-3435,648bd03d-247e-4d6f-87a9-12a67688cbf5,Scroll Rack,38.685,76.592,Highly liquid,0.4999,4,True,0.414,0.283,53.0,,0.0,86.97,70.5283,63.4156,,False,2026-12-10
+3435,648bd03d-247e-4d6f-87a9-12a67688cbf5,Scroll Rack,38.685,76.592,Highly liquid,0.4999,4,True,0.414,0.2778,54.0,,0.0,86.97,70.5283,63.4156,,False,2026-12-10
 3436,84d47913-53ac-4d4d-bac3-bc0306d43e12,Bloodshot Cyclops,0.575,76.5881,Highly liquid,0.596,4,True,0.4349,,,,0.0,80.8717,69.7343,,,False,2026-12-10
 3437,76c142ef-0f07-4215-8d11-d25f7114c70d,Tempt with Reflections,1.8,76.5829,Highly liquid,0.5489,4,True,0.5484,,,,0.0,83.8062,65.0258,,,False,2026-12-10
 3438,d4e54b48-956f-4467-8485-a5fdb44779fd,"Mr. House, President and CEO",7.74,76.5645,Highly liquid,0.5392,4,True,0.6348,,,,0.0,85.781,61.8182,,,False,2026-12-10
@@ -9343,7 +9343,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 9342,b77764fe-bc79-410a-995a-ac392f5b46b8,Impolite Entrance,0.345,56.403,Liquid,0.8481,4,True,0.6659,,,,0.0,53.6727,60.7715,,,False,2026-12-10
 9343,0156c94b-e64c-49de-a46c-a203c5e05e98,"Kykar, Zephyr Awakener",0.345,56.3915,Liquid,0.8481,4,True,0.6671,,,,0.0,53.6727,60.7415,,,False,2026-12-10
 9344,43e99cba-a6e3-4abc-a92b-aaf5839c72d2,"Hakim, Loreweaver",0.8,56.3908,Liquid,0.8485,4,True,0.6211,,,,1.0,52.7209,62.2625,,,False,2026-12-10
-9345,59119143-c0fa-49dd-adf0-e2fd3029c48b,Karakas,21.375,56.3887,Liquid,,4,False,0.2065,0.4167,24.0,,0.0,,44.6343,71.0816,,True,2026-12-10
+9345,59119143-c0fa-49dd-adf0-e2fd3029c48b,Karakas,21.375,56.3887,Liquid,,4,False,0.2065,0.44,25.0,,0.0,,44.6343,71.0816,,True,2026-12-10
 9346,fdb96b5c-ecac-4db3-8b9a-24f824149f91,"Nissa, Steward of Elements",0.485,56.3825,Liquid,0.8485,4,True,0.6221,,,,0.0,52.7209,62.2409,,,False,2026-12-10
 9347,7e09daa4-a0e6-447b-b0c5-6b1bf728525f,Wisedrafter's Will,0.305,56.3778,Liquid,0.8644,4,True,0.5545,,,,0.0,51.0889,64.8401,,,False,2026-12-10
 9348,1e9679e8-bef1-495c-8251-0d87d971e32a,"Leatherhead, Iron Gator",0.305,56.3778,Liquid,0.8644,4,True,0.5545,,,,0.0,51.0889,64.8401,,,False,2026-12-10
