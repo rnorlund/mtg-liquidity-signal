@@ -1314,7 +1314,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 1313,752566b4-d3f5-4f10-b6f5-7185809f7a9d,Lullmage Mentor,5.755,84.8008,Highly liquid,0.4493,4,True,0.3793,,,,0.0,93.0339,71.6278,,,False,2026-12-11
 1314,af147bb6-aa46-4fc9-af96-de3740c19fd5,Mountain Stronghold,6.3,84.7989,Highly liquid,0.4927,4,True,0.3406,,,,0.0,92.3375,72.7371,,,False,2026-12-11
 1315,7731217e-cdbb-4c38-a9c1-083c96f51931,Boon of the Spirit Realm,7.095,84.7973,Highly liquid,0.4942,4,True,0.314,,,,0.0,91.9313,73.3828,,,False,2026-12-11
-1316,531e6ffb-28e0-4e8e-ad88-2f3a243789cf,"Lady Zhurong, Warrior Queen",109.08,84.7898,Highly liquid,0.1999,4,True,0.6059,0.8,5.0,,0.0,99.9631,62.7961,81.9355,,False,2026-12-11
+1316,531e6ffb-28e0-4e8e-ad88-2f3a243789cf,"Lady Zhurong, Warrior Queen",109.08,84.7898,Highly liquid,0.1999,4,True,0.6059,0.75,4.0,,0.0,99.9631,62.7961,81.9355,,False,2026-12-11
 1317,a067233b-cff0-45ae-89d9-377e94fcf3b3,Grimoire Thief,0.67,84.7824,Highly liquid,0.4186,4,True,0.5229,,,,0.0,96.4259,66.1528,,,False,2026-12-11
 1318,72994a7a-7c0d-4f28-8cc0-28161d098d7f,"Appa, the Vigilant",4.315,84.7814,Highly liquid,0.4464,4,True,0.4015,,,,0.0,93.4453,70.919,,,False,2026-12-11
 1319,4b473a42-a0c5-43d5-93f9-c599e963a06b,Season of Weaving,4.47,84.7746,Highly liquid,0.4927,4,True,0.3427,,,,0.0,92.3375,72.674,,,False,2026-12-11
@@ -1471,7 +1471,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 1470,29375a7a-af4e-46aa-8d1c-e8d22d3c0ea7,"Glóin, Dwarf Emissary",10.055,83.9343,Highly liquid,0.4942,4,True,0.3951,,,,0.0,91.9313,71.139,,,False,2026-12-11
 1471,bccd8298-e056-4b91-b090-408c75467b92,Ritual of the Machine,7.58,83.9326,Highly liquid,0.4942,4,True,0.3953,,,,1.0,91.9313,71.1347,,,False,2026-12-11
 1472,cd68cc31-12fd-48ff-b37b-bccfe4172974,Sonic Screwdriver,3.09,83.9317,Highly liquid,0.4987,4,True,0.2478,,,,0.0,89.9926,74.2344,,,False,2026-12-11
-1473,59119143-c0fa-49dd-adf0-e2fd3029c48b,Karakas,20.605,83.9315,Highly liquid,0.4198,4,True,0.2418,0.44,25.0,,0.0,96.3785,74.2962,71.0816,,False,2026-12-11
+1473,59119143-c0fa-49dd-adf0-e2fd3029c48b,Karakas,20.605,83.9315,Highly liquid,0.4198,4,True,0.2418,0.4615,26.0,,0.0,96.3785,74.2962,71.0816,,False,2026-12-11
 1474,16629f59-bae8-4c19-bf50-443eb0ed6856,Felidar Retreat,1.635,83.9309,Highly liquid,0.498,4,True,0.3156,,,,0.0,90.5439,73.3501,,,False,2026-12-11
 1475,a9c58cfe-9630-48fa-84ad-50268eb725ed,Danse Macabre,3.015,83.9194,Highly liquid,0.4986,4,True,0.267,,,,0.0,90.1166,74.0039,,,False,2026-12-11
 1476,cdada8f0-d001-485c-a245-5e1c1ab748ab,Young Wei Recruits,2.035,83.8985,Highly liquid,0.3719,4,True,0.718,,,,0.0,99.2245,59.377,,,False,2026-12-11
@@ -2064,7 +2064,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 2063,5e7ef7fe-968b-4ada-9fe4-6fda0541aafc,The Earth Crystal,20.265,81.9518,Highly liquid,0.4998,4,True,0.2813,,,,0.0,87.0279,73.8302,,,False,2026-12-11
 2064,1202725c-170b-42d7-9f82-a431a987f30e,"Jaws, Relentless Predator",178.48,81.9485,Highly liquid,0.5278,4,True,0.2195,,,,0.0,86.5926,74.518,,,False,2026-12-11
 2065,2962fe4c-bf48-454b-8a6b-0f8253352ae8,Spelunking,3.625,81.9477,Highly liquid,0.4993,4,True,0.4064,,,,0.0,88.9244,70.785,,,False,2026-12-11
-2066,648bd03d-247e-4d6f-87a9-12a67688cbf5,Scroll Rack,16.26,81.9459,Highly liquid,0.3786,4,True,0.4397,0.2778,54.0,,0.0,98.9634,69.5423,63.4156,,False,2026-12-11
+2066,648bd03d-247e-4d6f-87a9-12a67688cbf5,Scroll Rack,16.26,81.9459,Highly liquid,0.3786,4,True,0.4397,0.2909,55.0,,0.0,98.9634,69.5423,63.4156,,False,2026-12-11
 2067,c71b2325-bde6-4364-a93b-8477ffeb25d8,"Toxrill, the Corrosive",18.21,81.9445,Highly liquid,0.4998,4,True,0.2827,,,,0.0,87.0279,73.8111,,,False,2026-12-11
 2068,191e003f-1a78-4d85-9c70-2ae132a5f9cc,"Aphelia, Viper Whisperer",14.93,81.9412,Highly liquid,0.4998,4,True,0.2969,,,,0.0,87.1465,73.6127,,,False,2026-12-11
 2069,402ec768-76fb-474e-ae74-babc90d833c4,Sunpetal Grove,1.265,81.9384,Highly liquid,0.4961,4,True,0.5171,,,,0.0,91.6623,66.3802,,,False,2026-12-11
@@ -3196,7 +3196,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 3195,7b03910a-2ca7-40cb-9c71-1c2cc856a287,Archpriest of Shadows,1.165,77.7769,Highly liquid,0.5341,4,True,0.5752,,,,0.0,86.4054,63.9714,,,False,2026-12-11
 3196,4a782bf9-4051-4613-8852-33b0d85a0edd,Ajani's Welcome,1.975,77.7757,Highly liquid,0.4992,4,True,0.7294,,,,0.0,89.4572,59.0853,,,False,2026-12-11
 3197,a7b45840-505d-4b7d-a084-549be08b0c20,In Search of Greatness,1.225,77.7683,Highly liquid,0.5382,4,True,0.5513,,,,0.0,85.7908,64.9323,,,False,2026-12-11
-3198,5e060d58-4d6e-425c-b7d4-727669fcce5b,Buster Sword,103.58,77.754,Highly liquid,0.5454,4,True,0.0794,0.3846,39.0,,0.0,84.2899,75.1848,67.8937,,False,2026-12-11
+3198,5e060d58-4d6e-425c-b7d4-727669fcce5b,Buster Sword,103.58,77.754,Highly liquid,0.5454,4,True,0.0794,0.3684,38.0,,0.0,84.2899,75.1848,67.8937,,False,2026-12-11
 3199,8b983a46-580f-4a94-8ef3-5253e503148e,Femeref Enchantress,8.99,77.7534,Highly liquid,0.5958,4,True,0.3547,,,,1.0,81.1115,72.3805,,,False,2026-12-11
 3200,178a79e2-64fd-4777-95fe-98b7834a642a,Quartzwood Crasher,2.075,77.7514,Highly liquid,0.5489,4,True,0.4732,,,,0.0,83.7176,68.2056,,,False,2026-12-11
 3201,4bf95747-4572-49b8-b892-87fe7f910252,Pathrazer of Ulamog,1.41,77.7465,Highly liquid,0.5969,4,True,0.2933,,,,0.0,80.2965,73.6665,,,False,2026-12-11
