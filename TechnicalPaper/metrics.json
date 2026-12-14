@@ -3,7 +3,7 @@
   "n_cards": 32364,
   "n_measured_spread": 18992,
   "median_measured_spread_pct": 86.8,
-  "corroboration_corr": 0.261,
+  "corroboration_corr": 0.262,
   "buckets": {
     "Illiquid": {
       "n": 532,
