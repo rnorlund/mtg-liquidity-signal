@@ -1,24 +1,24 @@
 {
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-16",
   "n_cards": 32364,
-  "n_measured_spread": 18975,
+  "n_measured_spread": 18930,
   "median_measured_spread_pct": 86.4,
-  "corroboration_corr": 0.265,
+  "corroboration_corr": 0.26,
   "buckets": {
     "Illiquid": {
       "n": 532,
       "median_spread_pct": 97.1
     },
     "Slow": {
-      "n": 20369,
+      "n": 20370,
       "median_spread_pct": 94.3
     },
     "Liquid": {
-      "n": 7578,
+      "n": 7618,
       "median_spread_pct": 79.9
     },
     "Highly liquid": {
-      "n": 3885,
+      "n": 3844,
       "median_spread_pct": 49.9
     }
   },
