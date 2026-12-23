@@ -1334,7 +1334,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 1333,684dfe99-c957-4b91-bd14-867c20b4b3db,Very Cryptic Command,1.68,84.7554,Highly liquid,0.4972,4,True,0.2462,,,,0.0,91.3105,74.2672,,,False,2026-12-22
 1334,040cbd8a-a9e5-454b-a5ae-9b66bb66b8e9,Nethergoyf,12.075,84.7465,Highly liquid,0.4521,4,True,0.3583,,,,0.0,92.5557,72.2519,,,False,2026-12-22
 1335,72994a7a-7c0d-4f28-8cc0-28161d098d7f,"Appa, the Vigilant",4.405,84.7306,Highly liquid,0.4438,4,True,0.4261,,,,0.0,93.9169,70.0326,,,False,2026-12-22
-1336,50d6fd91-23d3-4d32-804f-6233e4386904,Ouroboroid,40.6,84.7222,Highly liquid,0.3964,4,True,0.2268,0.4615,13.0,,0.0,98.164,74.4637,70.6618,,False,2026-12-22
+1336,50d6fd91-23d3-4d32-804f-6233e4386904,Ouroboroid,40.6,84.7222,Highly liquid,0.3964,4,True,0.2268,0.4286,14.0,,0.0,98.164,74.4637,70.6618,,False,2026-12-22
 1337,c850a29e-dc40-4ab6-89f1-d501a1a350d1,Constant Mists,16.795,84.712,Highly liquid,0.4498,4,True,0.37,,,,0.0,92.7139,71.9089,,,False,2026-12-22
 1338,d001febc-d511-4e65-a631-91dc9415056b,Pyrokinesis,4.555,84.7113,Highly liquid,0.4393,4,True,0.4639,,,,0.0,94.819,68.5389,,,False,2026-12-22
 1339,cf94cafc-527e-4b27-8a28-7807435aaccf,Beseech the Queen,3.885,84.7079,Highly liquid,0.4432,4,True,0.434,,,,0.0,94.0619,69.7415,,,False,2026-12-22
@@ -4922,7 +4922,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 4921,66bef5a7-79b7-4a9c-98dc-8670f867f04c,"Nethroi, Apex of Death",2.94,71.3034,Liquid,0.6656,4,True,0.5027,,,,0.0,74.0266,66.9463,,,False,2026-12-22
 4922,e7a7ba65-ad14-41d5-889b-9bbeae9ab3f7,Crippling Fear,0.535,71.3021,Liquid,0.697,4,True,0.4137,,,,0.0,71.8028,70.5011,,,False,2026-12-22
 4923,f0f7c3df-52f8-4835-a18f-69e56ffa3432,Ethereal Valkyrie,0.45,71.3,Liquid,0.6962,4,True,0.4603,,,,0.0,72.8896,68.7567,,,False,2026-12-22
-4924,57276db8-9d8d-4587-ae88-dfdc44343f17,The Fire Crystal,15.74,71.2951,Liquid,0.5498,4,True,0.2555,0.1077,65.0,,0.0,83.2858,74.1461,43.75,,False,2026-12-22
+4924,57276db8-9d8d-4587-ae88-dfdc44343f17,The Fire Crystal,15.74,71.2951,Liquid,0.5498,4,True,0.2555,0.1061,66.0,,0.0,83.2858,74.1461,43.75,,False,2026-12-22
 4925,3939fbe0-3be4-41ef-828d-c93f2cb33b4f,Living End,3.49,71.2878,Liquid,0.6241,4,True,0.6102,,,,0.0,76.6382,62.7271,,,False,2026-12-22
 4926,b55d8cd6-037d-4d7c-90ec-51249d34b02e,Sire of Insanity,0.605,71.285,Liquid,0.5973,4,True,0.8184,,,,0.0,79.8829,57.5284,,,False,2026-12-22
 4927,1afa006b-1190-4047-a9fe-4215f20df8f2,Thalakos Drifters,0.355,71.2823,Liquid,0.5969,4,True,0.9227,,,,0.0,80.6452,56.3017,,,False,2026-12-22
