@@ -1365,7 +1365,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 1364,048cc868-1657-448d-9f2c-97973e73f477,Zodiac Rabbit,17.455,84.5653,Highly liquid,0.4345,4,True,0.4825,,,,0.0,95.0406,67.8048,,,False,2026-12-23
 1365,95560508-7ac9-4be9-8a3f-3c7d5b52807b,Fellwar Stone,2.24,84.5624,Highly liquid,0.498,4,True,0.2236,,,,0.0,90.8604,74.4856,,,False,2026-12-23
 1366,0b4742b7-e769-4354-beaf-6b4d18768ec1,"Zhou Yu, Chief Commander",107.495,84.5573,Highly liquid,0.2922,4,True,0.6924,,,,0.0,99.8622,60.0695,,,False,2026-12-23
-1367,50d6fd91-23d3-4d32-804f-6233e4386904,Ouroboroid,48.365,84.5405,Highly liquid,0.3999,4,True,0.2148,0.4286,14.0,,0.0,97.7178,74.5598,70.6618,,False,2026-12-23
+1367,50d6fd91-23d3-4d32-804f-6233e4386904,Ouroboroid,48.365,84.5405,Highly liquid,0.3999,4,True,0.2148,0.4667,15.0,,0.0,97.7178,74.5598,70.6618,,False,2026-12-23
 1368,dabbf796-3b88-499e-8839-06fa36fe01ac,Marionette Master,2.365,84.5397,Highly liquid,0.4978,4,True,0.252,,,,0.0,91.0036,74.1976,,,False,2026-12-23
 1369,5b09c29d-97ff-4542-9aa9-64bafb8ec292,Necro-Impotence,1.955,84.5375,Highly liquid,0.4378,4,True,0.4744,,,,0.0,94.7834,68.1441,,,False,2026-12-23
 1370,298fd21f-8ac8-49a4-8ed6-689576ff4241,"Urza, Academy Headmaster",2.665,84.5307,Highly liquid,0.4983,4,True,0.1878,,,,0.0,90.6219,74.7848,,,False,2026-12-23
@@ -4645,7 +4645,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 4644,1d34e78e-4fe9-44e1-88d3-a98fd64555a9,Dread Cacodemon,3.655,72.2069,Liquid,0.5996,4,True,0.5783,,,,0.0,77.4002,63.8976,,,False,2026-12-23
 4645,7e16595f-bdeb-422e-b99a-bfc0ed52e9f8,Restless Cottage,1.34,72.2062,Liquid,0.6586,4,True,0.4961,,,,0.0,75.2611,67.3184,,,False,2026-12-23
 4646,d4cde3d5-eb13-4ad5-8178-08780dc85d39,Radstorm,7.325,72.1958,Liquid,0.7291,4,True,0.1767,,,,0.0,70.5376,74.849,,,False,2026-12-23
-4647,57276db8-9d8d-4587-ae88-dfdc44343f17,The Fire Crystal,7.89,72.1894,Liquid,0.4996,4,True,0.4396,0.1061,66.0,,0.0,88.0745,69.5247,43.75,,False,2026-12-23
+4647,57276db8-9d8d-4587-ae88-dfdc44343f17,The Fire Crystal,7.89,72.1894,Liquid,0.4996,4,True,0.4396,0.1045,67.0,,0.0,88.0745,69.5247,43.75,,False,2026-12-23
 4648,7b18cfad-a1cf-46c2-bcdd-7762c13d50e5,Thornvault Forager,3.355,72.1856,Liquid,0.6656,4,True,0.4536,,,,0.0,74.1929,68.9741,,,False,2026-12-23
 4649,d7e2b2ba-cb5e-41f1-ad33-baf56c0b72ed,Reckless Rage,0.835,72.1835,Liquid,0.5969,4,True,0.7515,,,,0.0,80.6393,58.6542,,,False,2026-12-23
 4650,a355908b-4359-4bfe-9bc4-ccf721ab3a13,Konda's Banner,7.99,72.1835,Liquid,0.5996,4,True,0.5692,,,,0.0,77.1219,64.282,,,False,2026-12-23
