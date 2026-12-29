@@ -1511,7 +1511,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 1510,e2348e0e-eeca-47b5-9417-bf4470ec29bb,"Squall, SeeD Mercenary",4.835,83.6887,Highly liquid,0.4992,4,True,0.2492,,,,0.0,89.6366,74.1721,,,False,2026-12-27
 1511,06b7987d-c876-4369-9c2d-ce1d35a01097,Eradicator Valkyrie,5.08,83.6849,Highly liquid,0.4992,4,True,0.2504,,,,0.0,89.6366,74.1622,,,False,2026-12-27
 1512,c207aaee-0b67-4520-ad02-2c289228be2a,Through the Breach,2.295,83.684,Highly liquid,0.4983,4,True,0.3426,,,,0.0,90.6197,72.5868,,,False,2026-12-27
-1513,50d6fd91-23d3-4d32-804f-6233e4386904,Ouroboroid,48.25,83.6815,Highly liquid,0.3999,4,True,0.2131,0.3889,18.0,,0.0,97.4904,74.5324,67.5,,False,2026-12-27
+1513,50d6fd91-23d3-4d32-804f-6233e4386904,Ouroboroid,48.25,83.6815,Highly liquid,0.3999,4,True,0.2131,0.3684,19.0,,0.0,97.4904,74.5324,67.5,,False,2026-12-27
 1514,176508ba-c107-4694-8dd7-ea34fca3b299,Allosaurus Rider,4.345,83.6801,Highly liquid,0.4992,4,True,0.2914,,,,0.0,89.959,73.6338,,,False,2026-12-27
 1515,0b2481d6-97a0-4f92-b7e5-3451863fd7fb,Archangel Elspeth,4.78,83.6783,Highly liquid,0.4992,4,True,0.2517,,,,0.0,89.6366,74.1449,,,False,2026-12-27
 1516,10c48d19-d91f-4674-b186-477acaf08e5a,"Kellan, the Fae-Blooded // Birthright Boon",6.505,83.6699,Highly liquid,0.4994,4,True,0.142,,,,0.0,89.0958,74.9886,,,False,2026-12-27
@@ -2253,7 +2253,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 2252,1a4c03ab-519a-4840-893a-769dfc5cf161,Risky Move,1.92,81.3032,Highly liquid,0.4978,4,True,0.5345,,,,0.0,91.0992,65.6295,,,False,2026-12-27
 2253,db961314-fe78-4362-902f-aa0dbf6c487d,Crown of Skemfar,0.89,81.3003,Highly liquid,0.4975,4,True,0.5439,,,,0.0,91.2777,65.3365,,,False,2026-12-27
 2254,a7243d25-22a2-4df5-adaf-1f40f5330ec1,Sakashima the Impostor,11.86,81.2953,Highly liquid,0.5414,4,True,0.2609,,,,0.0,85.8296,74.0405,,,False,2026-12-27
-2255,5def9f38-0a0b-4e8d-9f9d-29dcb46520b4,Esper Sentinel,59.85,81.2944,Highly liquid,0.3499,4,True,0.2353,0.25,20.0,,0.0,99.4299,74.313,53.75,,False,2026-12-27
+2255,5def9f38-0a0b-4e8d-9f9d-29dcb46520b4,Esper Sentinel,59.85,81.2944,Highly liquid,0.3499,4,True,0.2353,0.2857,21.0,,0.0,99.4299,74.313,53.75,,False,2026-12-27
 2256,e32c0de7-132d-4a39-85fb-da0ed1132878,Ascendant Evincar,1.795,81.292,Highly liquid,0.498,4,True,0.5276,,,,0.0,90.9127,65.8989,,,False,2026-12-27
 2257,bd0e22d1-4789-406d-9293-3ade30365b32,Strength Bobblehead,1.675,81.2879,Highly liquid,0.5415,4,True,0.2287,,,,0.0,85.6005,74.3878,,,False,2026-12-27
 2258,cd8ae9f2-edac-473a-8846-c08219e617c3,Steal Artifact,71.745,81.277,Highly liquid,0.3999,4,True,1.187,,,,0.0,97.4025,55.4762,,,False,2026-12-27
@@ -4485,7 +4485,7 @@ liquidity_rank,oracle_id,name,price,liquidity_score,bucket,spread_pct,n_provider
 4484,2c5c8250-1860-42a1-a335-071f54830d37,Pariah,2.27,72.749,Liquid,0.6241,4,True,0.5225,,,,0.0,76.8862,66.1295,,,False,2026-12-27
 4485,3d92e5ce-9d30-4203-9f84-6c36117440cf,Spellweaver Volute,0.835,72.7457,Liquid,0.5978,4,True,0.6325,,,,0.0,79.4944,61.9478,,,False,2026-12-27
 4486,bec6fb31-60a3-432f-ba36-aebf172f8b27,Growing Ranks,0.58,72.7337,Liquid,0.6962,4,True,0.3556,,,,0.0,73.0366,72.2491,,,False,2026-12-27
-4487,57276db8-9d8d-4587-ae88-dfdc44343f17,The Fire Crystal,9.015,72.7177,Liquid,0.4997,4,True,0.3804,0.0882,68.0,,0.0,87.9556,71.5114,43.75,,False,2026-12-27
+4487,57276db8-9d8d-4587-ae88-dfdc44343f17,The Fire Crystal,9.015,72.7177,Liquid,0.4997,4,True,0.3804,0.087,69.0,,0.0,87.9556,71.5114,43.75,,False,2026-12-27
 4488,2a14670b-2ab6-4e1d-9b33-610a87bdb7ce,Prosperous Bandit,0.76,72.7081,Liquid,0.5978,4,True,0.6368,,,,0.0,79.4944,61.8501,,,False,2026-12-27
 4489,9ed6f28f-a3db-48c5-9ab0-b90a7fba5f57,Royal Assassin,3.8,72.7081,Liquid,0.5992,4,True,0.5714,,,,0.0,78.0744,64.1221,,,False,2026-12-27
 4490,a9abed25-9256-4fc7-8afb-edb4286e18f4,Dina's Guidance,1.44,72.7038,Liquid,0.6586,4,True,0.4669,,,,0.0,75.4156,68.365,,,False,2026-12-27
